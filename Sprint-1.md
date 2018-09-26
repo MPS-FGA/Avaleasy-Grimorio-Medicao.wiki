@@ -1,6 +1,6 @@
 ## 1. Identificadores da Sprint
 
-* Número da Sprint: 0
+* Número da Sprint: 1
 * Planejamento da Sprint: 'linkar o planejamento aqui'
 * Data: 11/09/2018 até 18/09/2018
 
@@ -70,10 +70,10 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 |Artefato|Concluído?|
 |:--:|:--:|
 |Backlog da Sprint|✔|
-|Testes de Software|✔|
-|Incremento de Software|✔|
+|Testes de Software|x|
+|Incremento de Software|x|
 
-**QAP = 3, QAC = 3. PAP = 3/3 * 100 = 100%**
+**QAP = 3, QAC = 3. PAP = 1/3 * 100 = 33%**
 
 ---
 
@@ -93,72 +93,35 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|90%|100%|
-|Percentual de artefatos planejados concluídos por sprint|66%|100%|
-|Percentual de métricas coletadas|92%|100%|
-|Percentual de melhoria de métricas|--|72.2%|
-|Percentual de código testado (API)|0%|86.832%|
-|Complexidade Ciclomática (APP)|1.26|1.27|
-|Complexidade Ciclomática (API)|1.63|1.58|
+|Percentual de aderência ao processo|0%|0%|
+|Percentual de artefatos planejados concluídos por sprint|0%|0%|
+|Percentual de métricas coletadas|0%|0%|
+|Percentual de melhoria de métricas|--|0%|
+|Percentual de código testado (API)|0%|0%|
+|Complexidade Ciclomática (APP)|0|0|
+|Complexidade Ciclomática (API)|0|0|
 |Número de erros referentes a folha de estilo proposta|0%|0%|
 |Duplicação de código (APP)|0%|0%|
 |Duplicação de código (API)|0%|0%|
-|Percentual de endpoints documentados|84%|87.5%|
+|Percentual de endpoints documentados|0%|0%|
 |Burndown|--| Entregas ao longo da semana|
-|Velocity|8|9|
+|Velocity|0|0|
 
-PMM = QMM / QTM * 100 => (13/18) * 100 = 72.2%
-
+PMM = QMM / QTM * 100 => (0) * 100 = 0%
+Não coletamos dados para essa métrica pois não temos um padrão de comparação, portanto justifica a inexistência de informações.
 ---
 
 
 * **Percentual de histórias entregues por sprints**
-
-A **quantidade de histórias planejadas** foi retirada do [Planejamento da Sprint][Planejamento da Sprint].
-
-A **quantidade de histórias concluídas** foi retirada do [Repositório da API][Repositório da API] e do [Repositório do APP][Repositório do APP].
-
-|Artefato|Concluído?|
-|:--:|:--:|
-|US 01 (backend)|✔|
-|US 02 (backend)|✔|
-|US 03 (backend)|❌|
-|US 03 (frontend)|✔|
-|US 04 (backend)|✔|
-|US 04 (frontend)|❌|
-|US 05 (frontend)|❌|
-|US 06 (backend)|❌|
-|US 06 (frontend)|❌|
-|US 07 (backend)|❌|
-|US 07 (frontend)|❌|
-|US 08 (backend)|❌|
-|US 08 (frontend)|❌|
-|US 09 (backend)|❌|
-|US 09 (frontend)|❌|
-|US 010 (backend)|❌|
-|US 010 (frontend)|❌|
-
-**PHE = QHC / QHP * 100 => 4 / 17 * 100 = 23.52%**
-
+2 entregues, 7 planejadas
 ---
 
 * **Percentual de código testado**
-
-O percentual de código testado foi obtido da análise a partir da ferramenta incluída na integração contínua, o [coveralls][coveralls].
-
-**A cobertura de testes no [Repositório do APP][Repositório do APP] é de 38% na branch develop.**
-
-**A cobertura de testes no [Repositório da API][Repositório da API] é de 86.832% na branch develop.**
-
+* ***Métrica não coletada por falta de integração com a ferramenta.
 ---
 
 * **Complexidade Ciclomática**
-
-A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar][Sonar].
-
-**No [Repositório do APP][Repositório do APP] a ferramenta reportou uma complexidade ciclomática de 180, dividida em 141 métodos, caracterizando uma complexidade de 1.27 por método.**
-
-**No [Repositório da API], a ferramenta reportou uma complexidade ciclomática de 149, dividida em 94 métodos, caracterizando uma complexidade de 1.58 por método.**
+* ***Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
@@ -166,69 +129,53 @@ A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar
 
 O número de erros foi obtido através da análise realizada pela ferramenta [eslint][eslint] incluída na integração contínua.
 
-**O número de erros encontrados pelo [eslint][eslint] no [Repositório do APP][Repositório do APP] foi 0**.
+**O número de erros encontrados pelo [eslint][eslint] no [Repositório do avaleasy-backend][Repositório do avaleasy-backend] foi 0**.
 
-**Não há folha de estilo configurada na integração contínua do [Repositório da API][Repositório da API]**.
+**Não há folha de estilo configurada na integração contínua do [Repositório do avaleasy-backend][Repositório da API]**.
 
 ---
 
 * **Duplicação de código**
-
-A porcentagem de duplicação de código foi obtida através da análise realizada pela ferramenta [sonar][sonar].
-
-**No [Repositório do APP], não foram encontrados blocos de código duplicado segundo a análise da ferramenta [sonar]**.
-
-**No [Repositório da API], também não foram encontrados blocos de código duplicado.**
+* ***Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Percentual de endpoints documentados**
 
-A quantidade de endpoints documentados foi obtida da documentação da [API][Repositório da API] no _Swagger_.
+A quantidade de endpoints documentados foi obtida da documentação da [Avaleasy-backend][Avaleasy-backend].
 
-A quantidade total de endpoints foi obtida também no _Swagger_.
+A quantidade total de endpoints foi obtida manualmente.
 
-<b>PED = QED / QTD * 100 => 21 / 24* 100 = 87.5%</b>
+<b>PED = QED / QTD * 100 => 0% </b>
 
 ---
 
 * **Percentual de comentários no código**
 
-A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta [sonar][Sonar].
-
-|Projeto|Pull Request | Linhas de Código | Linhas de Comentário|Porcentagem |
-|:--:|:--:|:--:|:--:|:--:
-|API|39705|1427|743|52.06%|
-|API|a86a1|1445|751|51.97%|
-|API|9c8cc|1445|751|51.97%|
-|API|d63e8|1836|835|45.47%|
-|APP|987ff|1424|101|4.42%|
-|APP|03ce1|1255|62|4.94%|
-|APP|d6d9d|1254|62|4.94%|
-
+* ***Métrica não coletada por falta de integração com a ferramenta.
 ---
 
 * **Burndown**
 
-O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] e do [Repositório do APP][Repositório do APP].
+* ***Métrica não coletada por falta de integração com a ferramenta.
 
-**Burndown Repositório APP**
+**Burndown Repositório Avaleasy-backend**
 
-[[images/bapp-sprint2.PNG]]
+[[images/]]
 
 **Burndown Repositório API**
 
-[[images/bapi-sprint2.PNG]]
+[[images/]]
 
 ---
 
 * **Velocity**
 
-O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Ele foi obtido diretamente dos repositórios da [api][Repositório da API] e do [app][Repositório do APP]. **PC** representa a quantidade de pontos concluídos até aquela sprint, e **QP** representa o número de sprints.
+* ***Métrica não coletada por falta de integração com a ferramenta.
 
 [[images/velocitysp2.PNG]]
 
-**Velocity = PC / QP => 17 / 2 = 8.5**
+**Velocity = PC / QP => 0 / 0 = 0**
 
 ---
 
