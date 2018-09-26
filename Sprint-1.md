@@ -173,7 +173,7 @@ A quantidade total de endpoints foi obtida manualmente.
 
 * ***Métrica não coletada por falta de integração com a ferramenta.
 
-[[images/velocitysp2.PNG]]
+[[images/]]
 
 **Velocity = PC / QP => 0 / 0 = 0**
 
