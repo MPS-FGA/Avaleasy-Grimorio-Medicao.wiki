@@ -1,7 +1,7 @@
 ## 1. Identificadores da Sprint
 
 * Número da Sprint: 1
-* Planejamento da Sprint: 
+* Planejamento da Sprint:
 * Data: 11/09/2018 até 18/09/2018
 
 ### 1.1 Responsáveis
@@ -57,10 +57,10 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 |Revisar|✔|
 |Realizar Retrospectiva|✔|
 
-* A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade. 
+* A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade.
 
 
-**QPS = 11, QAR = 11; PAP = 11/11 * 100 => 100%**
+**QPS = 11, QAR = 11; PAP = 10/11 * 100 => 90,9%**
 
 ---
 
@@ -85,7 +85,7 @@ A **quantidade de métricas planejadas** foi retirada do [Planejamento das Colet
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 18/18 * 100 = 100%.**
+**No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => ??/18 * 100 = 100%.**
 
 ---
 
@@ -112,10 +112,13 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 PMM = QMM / QTM * 100 => (0) * 100 = 0%
 Não coletamos dados para essa métrica pois não temos um padrão de comparação, portanto justifica a inexistência de informações.
 ---
+---
 
 
 * **Percentual de histórias entregues por sprints**
-2 entregues, 7 planejadas
+Foram 2  histórias entregues de um total de 7 planejadas.
+
+* *Numero de histórias entregues / Número de histórias planejadas * 100 = 28,57%
 ---
 
 * **Percentual de código testado**
@@ -131,9 +134,7 @@ Não coletamos dados para essa métrica pois não temos um padrão de comparaç�
 
 O número de erros foi obtido através da análise realizada pela ferramenta [eslint][eslint] incluída na integração contínua.
 
-**O número de erros encontrados pelo [eslint][eslint] no [Repositório do avaleasy-backend][Repositório do avaleasy-backend] foi 0**.
-
-**Não há folha de estilo configurada na integração contínua do [Repositório do avaleasy-backend][Repositório da API]**.
+**O número de erros encontrados pelo [eslint][eslint] no [Repositório do avaleasy-backend][Repositório do avaleasy-backend] foi 0%**.
 
 ---
 
@@ -202,7 +203,6 @@ A quantidade total de endpoints foi obtida manualmente.
 
 \* = Não existe folha de etilo configurada na integração contínua da API.
 
-\*** = Não há indicador para essa porcentagem. 
+\*** = Não há indicador para essa porcentagem.
 
 ---
-
