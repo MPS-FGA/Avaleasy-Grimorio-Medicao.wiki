@@ -1,12 +1,13 @@
 ## 1. Identificadores da Sprint
 
 * Número da Sprint: 1
-* Planejamento da Sprint: 'linkar o planejamento aqui'
+* Planejamento da Sprint: 
 * Data: 11/09/2018 até 18/09/2018
 
 ### 1.1 Responsáveis
 
 Anderson Silva
+
 Ateldy Brasil
 
 ### 1.2. Índice de Métricas
@@ -16,20 +17,20 @@ Ateldy Brasil
 |Percentual de aderência ao processo| ✔ | -- |
 |Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
 |Percentual de métricas coletadas| ✔ | -- |
-|Percentual de melhoria de métricas| ✔ | -- |
-|Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
+|Percentual de melhoria de métricas| X | Primeira sprint na há Sprint anterior para comparar |
+|Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no plano de medição |
 |Percentual de histórias entregues por sprints|✔| -- |
-|Percentual de código testado (APP)|✔| -- |
-|Percentual de código testado (API)|✔| -- |
-|Complexidade Ciclomática (APP) |✔| -- |
-|Complexidade Ciclomática (API)|✔| -- |
-|Número de erros referentes a folha de estilo proposta (APP)|✔| -- |
-|Número de erros referentes a folha de estilo proposta (API)|✔| -- |
-|Duplicação de código (APP)|✔| -- |
-|Duplicação de código (API)|✔| -- |
-|Percentual de endpoints documentados |✔| -- |
-|Percentual de comentários no código* (APP)|✔| -- |
-|Percentual de comentários no código* (API)|✔| -- |
+|Percentual de código testado (APP)|X| Ferramenta não configurada |
+|Percentual de código testado (API)|X| Ferramenta não configurada |
+|Complexidade Ciclomática (APP) |X| Ferramenta não configurada |
+|Complexidade Ciclomática (API)|X| Ferramenta não configurada |
+|Número de erros referentes a folha de estilo proposta (APP)|✔| Verificar  |
+|Número de erros referentes a folha de estilo proposta (API)|✔| Verificar |
+|Duplicação de código (APP)|✔| Ferramenta não configurada |
+|Duplicação de código (API)|✔| Ferramenta não configurada |
+|Percentual de endpoints documentados |X| Ferramenta não configurada |
+|Percentual de comentários no código* (APP)|X| Ferramenta não configurada |
+|Percentual de comentários no código* (API)|X| -- |
 |Burndown|✔| -- |
 |Velocity|✔| -- |
 
@@ -51,12 +52,13 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 |Validar Requisitos*|✔|
 |Planejar Sprint|✔|
 |Desenvolver|✔|
-|Testar|✔|
+|Testar|X|
 |Realizar reunião com a equipe|✔|
 |Revisar|✔|
 |Realizar Retrospectiva|✔|
 
 * A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade. 
+
 
 **QPS = 11, QAR = 11; PAP = 11/11 * 100 => 100%**
 
@@ -161,11 +163,10 @@ A quantidade total de endpoints foi obtida manualmente.
 
 **Burndown Repositório Avaleasy-backend**
 
-[[images/]]
+![](imgs/burndown/sprint1_avaleasy.png)
+
 
 **Burndown Repositório API**
-
-[[images/]]
 
 ---
 
@@ -206,16 +207,3 @@ A quantidade total de endpoints foi obtida manualmente.
 
 ---
 
-[Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
-[Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM  
-[Apolo]:https://github.com/orgs/UnbFeelings/teams/apolo
-[Template para resultado de métricas por sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint
-[processo de desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento
-[Planejamento da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-02
-[Repositório da API]:https://github.com/UnbFeelings/unb-feelings-api
-[Repositório do APP]:https://github.com/UnbFeelings/unb-feelings-web-app
-[Revisão e Retrospectiva da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-2
-[coveralls]:https://coveralls.io/github/UnbFeelings/
-[sonar]:https://www.sonarqube.org/
-[eslint]:https://eslint.org/
-[7cfd9cbc1a]:https://github.com/UnbFeelings/unb-feelings-api/tree/7cfd9cbc1a16478e38080a0dc92f43711b5e0695
