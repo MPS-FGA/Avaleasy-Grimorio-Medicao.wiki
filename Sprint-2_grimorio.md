@@ -1,13 +1,16 @@
 ## 1. Identificadores da Sprint
 
 * Número da Sprint: 2
-* Planejamento da Sprint: 'linkar o planejamento aqui'
-* Data: 11/09/2018 até 18/09/2018
+* Planejamento da Sprint: 
+* Data: 18/09/2018 até 25/09/2018
 
 ### 1.1 Responsáveis
 
 Anderson Silva
+
 Ateldy Brasil
+
+Rafael Bragança
 
 ### 1.2. Índice de Métricas
 
