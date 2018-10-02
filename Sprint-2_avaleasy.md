@@ -1,8 +1,8 @@
 ## 1. Identificadores da Sprint
 
-* Número da Sprint: 1
+* Número da Sprint: 2
 * Planejamento da Sprint:
-* Data: 11/09/2018 até 18/09/2018
+* Data: 18/09/2018 até 25/09/2018
 
 ### 1.1 Responsáveis
 
@@ -97,10 +97,10 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|90%|0%|
-|Percentual de artefatos planejados concluídos por sprint|33%|0%|
-|Percentual de métricas coletadas|0%|0%|
-|Percentual de melhoria de métricas|--|0%|
+|Percentual de aderência ao processo|90%|100%|
+|Percentual de artefatos planejados concluídos por sprint|33%|100%|
+|Percentual de métricas coletadas|--|--|
+|Percentual de melhoria de métricas|--|28,57%|
 |Percentual de código testado (API)|0%|verificar|
 |Complexidade Ciclomática (APP)|--|--|
 |Complexidade Ciclomática (API)|--|--|
@@ -108,7 +108,7 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Duplicação de código (APP)|--|--|
 |Duplicação de código (API)|--|--|
 |Percentual de endpoints documentados|0%|verificar|
-|Burndown|--| COLETADO|
+|Burndown|--| COLETADO |
 |Velocity|--|--|
 
 PMM = QMM / QTM * 100 => (0) * 100 = 0%
@@ -162,7 +162,6 @@ A VERIFICAR COM EQUIPE
 
 * **Burndown**
 
-* ***Métrica não coletada por falta de integração com a ferramenta.
 
 **Burndown Repositório Avaleasy-backend**
 
@@ -189,13 +188,13 @@ Junto como o backend, imagem anterior.
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| 90,9% | BOM |
-|Percentual de artefatos planejados concluídos por sprint| 33% | RUIM |
+|Percentual de aderência ao processo| 100% | ÓTIMO |
+|Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
 |Percentual de métricas coletadas | % |  |
-|Percentual de melhoria de métricas| NÃO SE APLICA | |
-|Percentual de histórias entregues por sprints| 28.57%| RUIM |
-|Percentual de código testado (APP)|  | NÃO CONFIGURADO |
-|Percentual de código testado (API)|  | NÃO CONFIGURADO |
+|Percentual de melhoria de métricas| 28,57 | RUIM |
+|Percentual de histórias entregues por sprints| 78,5%| BOM |
+|Percentual de código testado (APP)|  | VERIFICAR |
+|Percentual de código testado (API)|  | VERIFICAR |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
 |Complexidade ciclomática (API) |  | NÃO CONFIGURADO |
 |Número de erros referentes a folha de estilo proposta (APP) | 100% | ÓTIMO |
