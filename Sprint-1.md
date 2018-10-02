@@ -10,6 +10,8 @@ Anderson Silva
 
 Ateldy Brasil
 
+Rafael Bragança
+
 ### 1.2. Índice de Métricas
 
 | Métrica | Coletada? | Justificativa |
@@ -31,8 +33,8 @@ Ateldy Brasil
 |Percentual de endpoints documentados |X| Ferramenta não configurada |
 |Percentual de comentários no código* (APP)|X| Ferramenta não configurada |
 |Percentual de comentários no código* (API)|X| -- |
-|Burndown|✔| -- |
-|Velocity|✔| -- |
+|Burndown|X| -- |
+|Velocity|X| -- |
 
 * = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
 

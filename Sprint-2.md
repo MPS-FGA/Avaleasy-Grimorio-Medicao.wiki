@@ -152,7 +152,7 @@ Não se aplica.
 
 **Burndown Repositório Grimorio do Mestre**
 
-[[images/]]
+
 
 ---
 
