@@ -22,19 +22,14 @@ Rafael Bragança
 |Percentual de melhoria de métricas| ✔ | -- |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
 |Percentual de histórias entregues por sprints|✔| -- |
-|Percentual de código testado (APP)|✔| -- |
-|Percentual de código testado (API)|✔| -- |
-|Complexidade Ciclomática (APP) |✔| -- |
-|Complexidade Ciclomática (API)|✔| -- |
-|Número de erros referentes a folha de estilo proposta (APP)|✔| -- |
-|Número de erros referentes a folha de estilo proposta (API)|✔| -- |
-|Duplicação de código (APP)|✔| -- |
-|Duplicação de código (API)|✔| -- |
-|Percentual de endpoints documentados |✔| -- |
-|Percentual de comentários no código* (APP)|✔| -- |
-|Percentual de comentários no código* (API)|✔| -- |
-|Burndown|✔| -- |
-|Velocity|✔| -- |
+|Percentual de código testado (APP)| X | FERRAMENTA NÃO CONFIGURADA |
+|Complexidade Ciclomática (APP) | X | FERRAMENTA NÃO CONFIGURADA |
+|Número de erros referentes a folha de estilo proposta (APP)|X| FERRAMENTA NÃO CONFIGURADA |
+|Duplicação de código (APP)| X | FERRAMENTA NÃO CONFIGURADA |
+|Percentual de endpoints documentados |X| NÃO SE APLICA |
+|Percentual de comentários no código* (APP)|X| FERRAMENTA NÃO CONFIGURADA |
+|Burndown|✔| VERIFICAR |
+|Velocity|✔| VERIFICAR |
 
 * = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
 
@@ -61,7 +56,7 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 
 * A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade. 
 
-**QPS = 11, QAR = 11; PAP = 10/11 * 100 => X%**
+**QPS = 10, QAR = 11; PAP = 10/11 * 100 => 90,9%**
 
 ---
 
@@ -74,9 +69,9 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 |:--:|:--:|
 |Backlog da Sprint|✔|
 |Testes de Software|x|
-|Incremento de Software|x|
+|Incremento de Software|✔|
 
-**QAP = 3, QAC = 3. PAP = 1/3 * 100 = 33%**
+**QAP = 3, QAC = 2. PAP = 2/3 * 100 = 66%**
 
 ---
 
@@ -100,12 +95,10 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Percentual de artefatos planejados concluídos por sprint|0%|0%|
 |Percentual de métricas coletadas|0%|0%|
 |Percentual de melhoria de métricas|--|0%|
-|Percentual de código testado (API)|0%|0%|
+|Percentual de código testado (APP)|0%|0%|
 |Complexidade Ciclomática (APP)|0|0|
-|Complexidade Ciclomática (API)|0|0|
 |Número de erros referentes a folha de estilo proposta|0%|0%|
 |Duplicação de código (APP)|0%|0%|
-|Duplicação de código (API)|0%|0%|
 |Percentual de endpoints documentados|0%|0%|
 |Burndown|--| Entregas ao longo da semana|
 |Velocity|0|0|
@@ -116,7 +109,11 @@ Não coletamos dados para essa métrica pois não temos um padrão de comparaç�
 
 
 * **Percentual de histórias entregues por sprints**
-1 entregues, 4 planejadas
+Foram 2  histórias entregues de um total de 3 planejadas.
+
+* *Numero de histórias entregues / Número de histórias planejadas * 100 = 66%
+
+
 ---
 
 * **Percentual de código testado**
@@ -152,10 +149,6 @@ Não se aplica.
 * **Burndown**
 
 * ***Métrica não coletada por falta de integração com a ferramenta.
-
-**Burndown Repositório Grimorio do Mestre**
-
-
 
 ---
 
