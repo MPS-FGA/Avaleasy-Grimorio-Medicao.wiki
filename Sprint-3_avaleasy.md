@@ -99,19 +99,19 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|90%|100%|
-|Percentual de artefatos planejados concluídos por sprint|33%|100%|
+|Percentual de aderência ao processo|100%||
+|Percentual de artefatos planejados concluídos por sprint|100%||
 |Percentual de métricas coletadas|--|--|
-|Percentual de melhoria de métricas|--|28,57%|
-|Percentual de código testado (API)|0%|verificar|
-|Complexidade Ciclomática (APP)|--|--|
-|Complexidade Ciclomática (API)|--|--|
+|Percentual de melhoria de métricas|28,57%||
+|Percentual de código testado (API)|VERIFICAR||
+|Complexidade Ciclomática (APP)||NAO CONFIGURADO|
+|Complexidade Ciclomática (API)|--|NAO CONFIGURADO|
 |Número de erros referentes a folha de estilo proposta|0%|0%|
-|Duplicação de código (APP)|--|--|
-|Duplicação de código (API)|--|--|
-|Percentual de endpoints documentados|0%|verificar|
+|Duplicação de código (APP)|--|NÃO CONFIGURADO|
+|Duplicação de código (API)|--|NÃO CONFIGURADO|
+|Percentual de endpoints documentados|0%|NÃO CONFIGURADO|
 |Burndown|--| COLETADO |
-|Velocity|--|--|
+|Velocity|--| |
 
 PMM = QMM / QTM * 100 => (0) * 100 = 0%
 Não coletamos dados para essa métrica pois não temos um padrão de comparação, portanto justifica a inexistência de informações.
@@ -122,7 +122,7 @@ Não coletamos dados para essa métrica pois não temos um padrão de comparaç�
 * **Percentual de histórias entregues por sprints**
 Foram 2  histórias entregues de um total de 6 planejadas.
 
-* *Numero de histórias entregues / Número de histórias planejadas * 100 = 78,5%
+* *Numero de histórias entregues / Número de histórias planejadas * 100 = 33%
 ---
 
 * **Percentual de código testado**
@@ -191,8 +191,8 @@ Junto como o backend, imagem anterior.
 |Percentual de aderência ao processo| 100% | ÓTIMO |
 |Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
 |Percentual de métricas coletadas | % |  |
-|Percentual de melhoria de métricas| 28,57 | RUIM |
-|Percentual de histórias entregues por sprints| 78,5%| BOM |
+|Percentual de melhoria de métricas|  |  |
+|Percentual de histórias entregues por sprints| 33% | RUIM |
 |Percentual de código testado (APP)|  | VERIFICAR |
 |Percentual de código testado (API)|  | VERIFICAR |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
