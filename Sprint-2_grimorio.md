@@ -166,22 +166,18 @@ Não se aplica.
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| 100% | ÓTIMO |
-|Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
-|Percentual de métricas coletadas | 100% | ÓTIMO |
-|Percentual de melhoria de métricas| 72.5% | BOM|
-|Percentual de histórias entregues por sprints| 23.52%| RUIM |
-|Percentual de código testado (APP)| 38% | RUIM |
-|Percentual de código testado (API)| 86% | BOM |
-|Complexidade ciclomática (APP) | 1.27 | ÓTIMO |
-|Complexidade ciclomática (API) | 1.58 | ÓTIMO |
-|Número de erros referentes a folha de estilo proposta (APP) | 0 | ÓTIMO |
-|Número de erros referentes a folha de estilo proposta (API)* | -- |--|
-|Duplicação de código (APP) | 0 | Não há indicador |
-|Duplicação de código (API) | 0 | Não há indicador |
-|Percentual de endpoints documentados| 87.5% | BOM |
-|Percentual de comentários no código (APP)** | 4.68% (MÉDIA)| RUIM |
-|Percentual de comentários no código (API)** | 50.36% (MÉDIA)| Não há indicador para essa porcentagem |
+|Percentual de aderência ao processo| 90.9% | BOM |
+|Percentual de artefatos planejados concluídos por sprint| 66% | REGULAR |
+|Percentual de métricas coletadas |  |  |
+|Percentual de melhoria de métricas| FAZERS | |
+|Percentual de histórias entregues por sprints| 66%| REGULAR |
+|Percentual de código testado (APP)|  | NÃO CONFIGURADO |
+|Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
+|Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
+|Duplicação de código (APP) |  | NÃO CONFIGURADO |
+|Percentual de endpoints documentados|  | NÃO SE APLICA |
+|Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
+|Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
 \* = Não existe folha de etilo configurada na integração contínua da API.
 
