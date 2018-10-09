@@ -173,20 +173,15 @@ Foram 1  histórias entregues de um total de 4 planejadas.
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 90,9% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 33% | RUIM |
-|Percentual de métricas coletadas | % |  |
-|Percentual de melhoria de métricas| NÃO SE APLICA | |
-|Percentual de histórias entregues por sprints| 28.57%| RUIM |
+|Percentual de métricas coletadas |  |  |
+|Percentual de melhoria de métricas|  | NÃO SE APLICA |
+|Percentual de histórias entregues por sprints| 25%| RUIM |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
-|Percentual de código testado (API)|  | NÃO CONFIGURADO |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
-|Complexidade ciclomática (API) |  | NÃO CONFIGURADO |
-|Número de erros referentes a folha de estilo proposta (APP) | 100% | ÓTIMO |
-|Número de erros referentes a folha de estilo proposta (API) | 100% | ÓTIMO|
+|Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
 |Duplicação de código (APP) |  | NÃO CONFIGURADO |
-|Duplicação de código (API) |  | NÃO CONFIGURADO |
-|Percentual de endpoints documentados| 0% | RUIM |
+|Percentual de endpoints documentados|  | NÃO SE APLICA |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
-|Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
 ---
 
