@@ -91,12 +91,12 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|90.9%||
-|Percentual de artefatos planejados concluídos por sprint|66%||
+|Percentual de aderência ao processo|90.9%|90.9%|
+|Percentual de artefatos planejados concluídos por sprint|66%|66%|
 |Percentual de métricas coletadas|%|%|
-|Percentual de melhoria de métricas|9%||
+|Percentual de melhoria de métricas|9%|0%|
 |Percentual de código testado (APP)|0%|0%|
-|Complexidade Ciclomática (APP)|0|0|
+|Complexidade Ciclomática (APP)|||
 |Número de erros referentes a folha de estilo proposta|||
 |Duplicação de código (APP)|||
 |Percentual de endpoints documentados|NÃO SE APLICA||
