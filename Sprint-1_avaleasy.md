@@ -171,12 +171,15 @@ A quantidade total de endpoints foi obtida manualmente.
 
 **Burndown Repositório API**
 
+Junto com o backend, imagem anterior.
+
 ---
 
 * **Velocity**
 
 * ***Métrica não coletada por falta de integração com a ferramenta.
 
+![](imgs/burndown/velocity_avaleasy_has_no_valid_milestones.png)
 
 **Velocity = PC / QP => 0 / 0 = 0**
 
