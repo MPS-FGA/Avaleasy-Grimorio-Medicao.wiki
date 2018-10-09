@@ -91,17 +91,17 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|90.9%|90.9%|
-|Percentual de artefatos planejados concluídos por sprint|33%|66%|
+|Percentual de aderência ao processo|90.9%||
+|Percentual de artefatos planejados concluídos por sprint|66%||
 |Percentual de métricas coletadas|%|%|
-|Percentual de melhoria de métricas|--|9%|
+|Percentual de melhoria de métricas|9%||
 |Percentual de código testado (APP)|0%|0%|
 |Complexidade Ciclomática (APP)|0|0|
-|Número de erros referentes a folha de estilo proposta|0%|0%|
-|Duplicação de código (APP)|0%|0%|
+|Número de erros referentes a folha de estilo proposta|||
+|Duplicação de código (APP)|||
 |Percentual de endpoints documentados|NÃO SE APLICA||
-|Burndown|--| Entregas ao longo da semana|
-|Velocity|0|0|
+|Burndown|--| |
+|Velocity|||
 
 PMM = QMM / QTM * 100 => (0) * 100 = 0%
 Não coletamos dados para essa métrica pois não temos um padrão de comparação, portanto justifica a inexistência de informações.
@@ -111,7 +111,7 @@ Não coletamos dados para essa métrica pois não temos um padrão de comparaç�
 * **Percentual de histórias entregues por sprints**
 Foram 4 histórias entregues de um total de 5 planejadas.
 
-* *Numero de histórias entregues / Número de histórias planejadas * 100 = 87%
+* *Numero de histórias entregues / Número de histórias planejadas * 100 = 80%
 
 
 ---
@@ -170,7 +170,7 @@ Não se aplica.
 |Percentual de artefatos planejados concluídos por sprint| 66% | REGULAR |
 |Percentual de métricas coletadas |  |  |
 |Percentual de melhoria de métricas| FAZERS | |
-|Percentual de histórias entregues por sprints| 66%| REGULAR |
+|Percentual de histórias entregues por sprints| 80%| BOM |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
 |Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
