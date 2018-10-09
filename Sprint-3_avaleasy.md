@@ -99,8 +99,8 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|100%||
-|Percentual de artefatos planejados concluídos por sprint|100%||
+|Percentual de aderência ao processo|100%|100%|
+|Percentual de artefatos planejados concluídos por sprint|100%|100%|
 |Percentual de métricas coletadas|--|--|
 |Percentual de melhoria de métricas|28,57%||
 |Percentual de código testado (API)|VERIFICAR||
