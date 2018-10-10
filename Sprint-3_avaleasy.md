@@ -32,12 +32,10 @@ Rafael Bragança
 |Duplicação de código (APP)|✔| Ferramenta não configurada |
 |Duplicação de código (API)|✔| Ferramenta não configurada |
 |Percentual de endpoints documentados |X| Ferramenta não configurada |
-|Percentual de comentários no código* (APP)|X| Ferramenta não configurada |
-|Percentual de comentários no código* (API)|X| Verificar |
+|Percentual de comentários no código (APP)|X| Ferramenta não configurada |
+|Percentual de comentários no código (API)|X| Verificar |
 |Burndown|✔| -- |
 |Velocity|✔| -- |
-
-* = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
 
 ## 2. Métricas Coletadas
 
@@ -70,8 +68,8 @@ As atividades referentes a requisitos já foram contempladas, pois os requisitos
 
 * **Percentual de artefatos planejados concluídos por sprint**
 
-A **quantidade de artefatos planejados** foi coletada do [Processo de Desenvolvimento][processo de desenvolvimento].
-A **quantidade de artefatos concluídos** foi coletada deste repositório.
+    A **quantidade de artefatos planejados** foi coletada do Processo de Desenvolvimento.
+    A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 |Artefato|Concluído?|
 |:--:|:--:|
@@ -85,11 +83,11 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 * **Percentual de métricas coletadas**
 
-A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas][plano de medição] e do [Plano GQM][Plano GQM].
+    A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o) e do [Plano GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM).
 
-A **quantidade de métricas coletadas** foi retirada deste documento.
+    A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => ??/18 * 100 = 100%.**
+    **No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => ??/18 * 100 = 100%.**
 
 ---
 
@@ -110,56 +108,59 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Duplicação de código (APP)|--|NÃO CONFIGURADO|
 |Duplicação de código (API)|--|NÃO CONFIGURADO|
 |Percentual de endpoints documentados|0%|NÃO CONFIGURADO|
-|Burndown|--| COLETADO |
-|Velocity|--| |
+|Burndown|COLETADO| -- |
+|Velocity|--|--|
 
-PMM = QMM / QTM * 100 => (0) * 100 = 0%
+**PMM = QMM / QTM * 100 => (0) * 100 = 0%**
+
 Não coletamos dados para essa métrica pois não temos um padrão de comparação, portanto justifica a inexistência de informações.
----
+
 ---
 
 
 * **Percentual de histórias entregues por sprints**
 Foram 2  histórias entregues de um total de 6 planejadas.
 
-* *Numero de histórias entregues / Número de histórias planejadas * 100 = 33%
+    Numero de histórias entregues / Número de histórias planejadas * 100 = 33%
 ---
 
 * **Percentual de código testado**
-* ***Verificar
+    Verificar
 ---
 
 * **Complexidade Ciclomática**
-* ***Métrica não coletada por falta de integração com a ferramenta.
+    
+    Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Número de erros referentes a folha de estilo proposta**
 
-O número de erros foi obtido através da análise realizada pela ferramenta [eslint][eslint] incluída na integração contínua.
+    O número de erros foi obtido através da análise realizada pela ferramenta [eslint][eslint] incluída na integração contínua.
 
-**O número de erros encontrados pelo [eslint][eslint] no [Repositório do avaleasy-backend][Repositório do avaleasy-backend] foi 0%**.
+    **O número de erros encontrados pelo [eslint][eslint] no [Repositório do avaleasy-backend][Repositório do avaleasy-backend] foi 0%**.
 
 ---
 
 * **Duplicação de código**
-* ***Métrica não coletada por falta de integração com a ferramenta.
+    
+    Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Percentual de endpoints documentados**
 
-A quantidade de endpoints documentados foi obtida da documentação da [Avaleasy-backend][Avaleasy-backend].
+    A quantidade de endpoints documentados foi obtida da documentação da [Avaleasy-backend][Avaleasy-backend].
 
-A VERIFICAR COM EQUIPE
+    A VERIFICAR COM EQUIPE
 
-<b>PED = QED / QTD * 100 => 0% </b>
+    <b>PED = QED / QTD * 100 => 0% </b>
 
 ---
 
 * **Percentual de comentários no código**
 
-* ***Métrica não coletada por falta de integração com a ferramenta.
+    Métrica não coletada por falta de integração com a ferramenta.
 ---
 
 * **Burndown**
@@ -177,7 +178,7 @@ Junto com o backend, imagem anterior.
 
 * **Velocity**
 
-* ***Métrica não coletada por falta de integração com a ferramenta.
+    Métrica não coletada por falta de integração com a ferramenta.
 
 ![](imgs/velocity/velocity_avaleasy_has_no_valid_milestones.png)
 
