@@ -19,35 +19,29 @@ Weyler Almeida
 |Percentual de aderência ao processo| ✔ | -- |
 |Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
 |Percentual de métricas coletadas| ✔ | -- |
-|Percentual de melhoria de métricas| X | Primeira sprint na há Sprint anterior para comparar |
+|Percentual de melhoria de métricas| X | Primeira sprint não há Sprint anterior para comparar |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no plano de medição |
 |Percentual de histórias entregues por sprints|✔| -- |
-|Percentual de código testado (APP)|X| Ferramenta não configurada |
-|Percentual de código testado (API)|X| Ferramenta não configurada |
-|Complexidade Ciclomática (APP) |X| Ferramenta não configurada |
-|Complexidade Ciclomática (API)|X| Ferramenta não configurada |
-|Número de erros referentes a folha de estilo proposta (APP)|✔| Verificar  |
-|Número de erros referentes a folha de estilo proposta (API)|✔| Verificar |
-|Duplicação de código (APP)|✔| Ferramenta não configurada |
-|Duplicação de código (API)|✔| Ferramenta não configurada |
-|Percentual de endpoints documentados |X| Não se aplica |
-|Percentual de comentários no código* (APP)|X| Ferramenta não configurada |
-|Percentual de comentários no código* (API)|X| -- |
-|Burndown|✔| -- |
-|Velocity|✔| -- |
+|Percentual de código testado (APP)|X| FERRAMENTA NÃO CONFIGURADA |
+|Complexidade Ciclomática (APP) |X| FERRAMENTA NÃO CONFIGURADA |
+|Número de erros referentes a folha de estilo proposta (APP)|X| FERRAMENTA NÃO CONFIGURADA  |
+|Duplicação de código (APP)|X| FERRAMENTA NÃO CONFIGURADA |
+|Percentual de endpoints documentados |X| NÃO SE APLICA AO APP |
+|Percentual de comentários no código* (APP)|X| FERRAMENTA NÃO CONFIGURADA |
+|Burndown| X | FERRAMENTA NÃO CONFIGURADA CORRETAMENTE |
+|Velocity|X | FERRAMENTA NÃO CONFIGURADA CORRETAMENTE |
 
-* = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
 
 ## 2. Métricas Coletadas
 
 * **Percentual de aderência ao processo**
 
-A **quantidade de atividades planejadas para a sprint** foi coletada do conjunto de atividades definidas no [processo de desenvolvimento][processo de desenvolvimento].
-A **quantidade de atividades realizadas** foi coletada com uma entrevista com um dos membros da equipe de desenvolvimento.
+A quantidade de atividades planejadas para a sprint foi coletada do conjunto de atividades definidas no processo de desenvolvimento.
+A **quantidade de atividades realizadas** foi coletada através de uma entrevista com um dos membros da equipe de desenvolvimento.
 
 | Atividade | Realizada? |
 |:--:|:--:|
-|Elicitar Requisitos*|✔|
+|Elicitar Requisitos|✔|
 |Analisar Requisitos|✔|
 |Refinar Requisitos|✔|
 |Documentar Requisitos|✔|
@@ -59,8 +53,9 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 |Revisar|✔|
 |Realizar Retrospectiva|✔|
 
-* A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade.
+* A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade. Os requisitos já haviam sido leventadas pelos monitores.
 
+---
 
 **QPS = 11, QAR = 11; PAP = 10/11 * 100 => 90,9%**
 
@@ -68,8 +63,9 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 
 * **Percentual de artefatos planejados concluídos por sprint**
 
-A **quantidade de artefatos planejados** foi coletada do [Processo de Desenvolvimento][processo de desenvolvimento].
-A **quantidade de artefatos concluídos** foi coletada deste repositório.
+A quantidade de artefatos planejados** foi coletada do Processo de Desenvolvimento.
+
+A **quantidade de artefatos concluídos** foi coletada deste repositório através de entrevistas e analisando documentos elaborados.
 
 |Artefato|Concluído?|
 |:--:|:--:|
@@ -77,93 +73,89 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 |Testes de Software|x|
 |Incremento de Software|x|
 
+---
+
 **QAP = 3, QAC = 3. PAP = 1/3 * 100 = 33%**
 
 ---
 
 * **Percentual de métricas coletadas**
 
-A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas][plano de medição] e do [Plano GQM][Plano GQM].
+A **quantidade de métricas planejadas** foi retirada do Planejamento das Coletas e do Plano GQM.
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => ??/18 * 100 = 100%.**
+---
+
+QMC / QMP * 100 => 4/12 * 100 = 33,3%.**
 
 ---
 
 * **Percentual de melhoria de métricas**
 
-As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na tabela abaixo. As métricas não citadas ou não melhoraram, ou se mantiveram ruins.
 
-|Métrica|Valor Sprint Anterior| Valor Atual|
-|:--:|:--:|:--:|
-|Percentual de aderência ao processo|0%|0%|
-|Percentual de artefatos planejados concluídos por sprint|0%|0%|
-|Percentual de métricas coletadas|0%|0%|
-|Percentual de melhoria de métricas|--|0%|
-|Percentual de código testado (API)|0%|0%|
-|Complexidade Ciclomática (APP)|0|0|
-|Complexidade Ciclomática (API)|0|0|
-|Número de erros referentes a folha de estilo proposta|0%|0%|
-|Duplicação de código (APP)|0%|0%|
-|Duplicação de código (API)|0%|0%|
-|Percentual de endpoints documentados|0%|0%|
-|Burndown|--| Entregas ao longo da semana|
-|Velocity|0|0|
+Métrica não coletada por se tratar da primeira sprint, logo não é possível fazer comparações.
 
-PMM = QMM / QTM * 100 => (0) * 100 = 0%
-Não coletamos dados para essa métrica pois não temos um padrão de comparação, portanto justifica a inexistência de informações.
----
----
-
+--- 
 
 * **Percentual de histórias entregues por sprints**
-Foram 1  histórias entregues de um total de 4 planejadas.
 
-* *Numero de histórias entregues / Número de histórias planejadas * 100 = 25%
+Foi entregue 1 história entregue de um total de 4 planejadas.
+
+* Numero de histórias entregues / Número de histórias planejadas * 100 = 1 / 4 * 100  =   25%
 ---
 
 * **Percentual de código testado**
-* ***Métrica não coletada por falta de integração com a ferramenta.
+
+Métrica não coletada por falta de integração com a ferramenta.
+
 ---
 
 * **Complexidade Ciclomática**
-* ***Métrica não coletada por falta de integração com a ferramenta.
+
+Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Número de erros referentes a folha de estilo proposta**
-* ***Métrica não coletada por falta de integração com a ferramenta.
 
+Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Duplicação de código**
-* ***Métrica não coletada por falta de integração com a ferramenta.
+
+Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Percentual de endpoints documentados**
 
-* ***Métrica não se aplica ao presente projeto.
+Métrica não se aplica ao presente projeto.
+
+---
 
 * **Percentual de comentários no código**
 
-* ***Métrica não coletada por falta de integração com a ferramenta.
+Métrica não coletada por falta de integração com a ferramenta.
+
 ---
 
 * **Burndown**
 
-* ***Métrica não coletada por falta de integração com a ferramenta.
+Ferramenta não configurada corretamente. 
 
-**Burndown Repositório Grimorio**
+![](imgs/burndown/sprint1_grimorio.png)
 
 ---
 
 * **Velocity**
 
+Ferramenta não configurada corretamente.
 
-**Velocity = PC / QP => 0 / 0 = 0**
+![](imgs/velocity/realese_velocity_grimorio.png)
+
+
 
 ---
 
@@ -173,15 +165,15 @@ Foram 1  histórias entregues de um total de 4 planejadas.
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 90,9% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 33% | RUIM |
-|Percentual de métricas coletadas |  |  |
-|Percentual de melhoria de métricas|  | NÃO SE APLICA |
+|Percentual de métricas coletadas | 33,3% | RUIM |
+|Percentual de melhoria de métricas| -- | NÃO SE APLICA |
 |Percentual de histórias entregues por sprints| 25%| RUIM |
-|Percentual de código testado (APP)|  | NÃO CONFIGURADO |
-|Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
-|Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
-|Duplicação de código (APP) |  | NÃO CONFIGURADO |
-|Percentual de endpoints documentados|  | NÃO SE APLICA |
-|Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
+|Percentual de código testado (APP)| -- | NÃO CONFIGURADO |
+|Complexidade ciclomática (APP) | -- | NÃO CONFIGURADO |
+|Número de erros referentes a folha de estilo proposta (APP) | -- | NÃO CONFIGURADO |
+|Duplicação de código (APP) | -- | NÃO CONFIGURADO |
+|Percentual de endpoints documentados| -- | NÃO SE APLICA |
+|Percentual de comentários no código (APP) | -- | NÃO CONFIGURADO |
 
 ---
 
