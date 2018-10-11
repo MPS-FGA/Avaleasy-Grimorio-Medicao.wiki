@@ -107,7 +107,7 @@ Métrica não coletada por falta de integração com a ferramenta.
 
 ![](imgs/ferramenta/sprint4_grimorio.jpg)
 
-A ferramenta atesta duplicação 14.
+A ferramenta atesta duplicação 17.
 
 ---
 
