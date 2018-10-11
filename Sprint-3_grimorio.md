@@ -136,7 +136,9 @@ Métrica não coletada por falta de integração com a ferramenta.
 
 * **Duplicação de código**
 
-Métrica não coletada por falta de integração com a ferramenta.
+![](imgs/ferramenta/sprint3_grimorio.jpg)
+
+A ferramenta atesta duplicação 6.
 
 ---
 
