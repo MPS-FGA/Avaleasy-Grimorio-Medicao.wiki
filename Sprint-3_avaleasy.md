@@ -99,7 +99,7 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo|100%|100%|
 |Percentual de artefatos planejados concluídos por sprint|100%|100%|
-|Percentual de métricas coletadas|--|--|
+|Percentual de métricas coletadas|--|21,05|
 |Percentual de melhoria de métricas|28,57%|0%|
 |Percentual de código testado (API)||NÃO CONFIGURADO|
 |Complexidade Ciclomática (APP)||NAO CONFIGURADO|

@@ -17,19 +17,19 @@ Rafael Bragança
 
 | Métrica | Coletada? | Justificativa |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| ✔ | -- |
-|Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
+|Percentual de aderência ao processo| X | -- |
+|Percentual de artefatos planejados concluídos por sprint| x | -- |
 |Percentual de métricas coletadas| ✔ | -- |
 |Percentual de melhoria de métricas| ✔ | -- |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no plano de medição |
-|Percentual de histórias entregues por sprints|✔| -- |
+|Percentual de histórias entregues por sprints|X| -- |
 |Percentual de código testado (APP)|X| Ferramenta não configurada |
 |Percentual de código testado (API)|X| Ferramenta não configurada |
 |Complexidade Ciclomática (APP) |X| Ferramenta não configurada |
 |Complexidade Ciclomática (API)|X| Ferramenta não configurada |
 |Número de erros referentes a folha de estilo proposta (APP)|X| Ferramenta não configurada  |
 |Número de erros referentes a folha de estilo proposta (API)|X| Ferramenta não configurada |
-|Duplicação de código (APP)|X| Ferramenta não configurada |
+|Duplicação de código (APP)|✔| Ferramenta não configurada |
 |Duplicação de código (API)|X| Ferramenta não configurada |
 |Percentual de endpoints documentados |X| Ferramenta não configurada |
 |Percentual de comentários no código (APP)|X| Ferramenta não configurada |
@@ -41,43 +41,13 @@ Rafael Bragança
 
 * **Percentual de aderência ao processo**
 
-A **quantidade de atividades planejadas para a sprint** foi coletada do conjunto de atividades definidas no processo de desenvolvimento.
-A **quantidade de atividades realizadas** foi coletada com uma entrevista com base na sprint review disponibilizada pela equipe de desenvolvimento.
-As atividades referentes a requisitos já foram contempladas, pois os requisitos a serem entregues já foram passados pelos monitores.
-
-| Atividade | Realizada? |
-|:--:|:--:|
-|Elicitar Requisitos*|✔|
-|Analisar Requisitos|✔|
-|Refinar Requisitos|✔|
-|Documentar Requisitos|✔|
-|Validar Requisitos*|✔|
-|Planejar Sprint|✔|
-|Desenvolver|✔|
-|Testar|✔|
-|Realizar reunião com a equipe|✔|
-|Revisar|✔|
-|Realizar Retrospectiva|✔|
-
-* A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade.
-
-
-**QPS = 11, QAR = 11; PAP = 11/11 * 100 => 100%**
+    Métrica não coletada, não houve comunicação com a equipe e documentos não foram entregues.
 
 ---
 
 * **Percentual de artefatos planejados concluídos por sprint**
 
-    A **quantidade de artefatos planejados** foi coletada do Processo de Desenvolvimento.
-    A **quantidade de artefatos concluídos** foi coletada deste repositório.
-
-|Artefato|Concluído?|
-|:--:|:--:|
-|Backlog da Sprint|✔|
-|Testes de Software|✔|
-|Incremento de Software|✔|
-
-**QAP = 3, QAC = 3. PAP = 3/3 * 100 = 100%**
+    Métrica não coletada, não houve comunicação com a equipe e documentos não foram entregues.
 
 ---
 
@@ -87,7 +57,7 @@ As atividades referentes a requisitos já foram contempladas, pois os requisitos
 
     A **quantidade de métricas coletadas** foi retirada deste documento.
 
-    **No total, foi planejada a coleta de 19 métricas, de maneira que 19 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 4/19 * 100 = 21,05%.**
+    **No total, foi planejada a coleta de 19 métricas, de maneira que 19 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 3/19 * 100 = 15,78%.**
 
 ---
 
@@ -97,18 +67,18 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|100%|%|
-|Percentual de artefatos planejados concluídos por sprint|100%|%|
-|Percentual de métricas coletadas|--|--|
-|Percentual de melhoria de métricas|0%|%|
+|Percentual de aderência ao processo|100%|-|
+|Percentual de artefatos planejados concluídos por sprint|100%|-|
+|Percentual de métricas coletadas|21,05%|15,78%|
+|Percentual de melhoria de métricas|0%|0%|
 |Percentual de código testado (API)||NÃO CONFIGURADO|
-|Complexidade Ciclomática (APP)||NAO CONFIGURADO|
+|Complexidade Ciclomática (APP)|NAO CONFIGURADO|6|
 |Complexidade Ciclomática (API)|--|NAO CONFIGURADO|
 |Número de erros referentes a folha de estilo proposta|NÃO CONFIGURADO|NÃO CONFIGURADO|
 |Duplicação de código (APP)|--|NÃO CONFIGURADO|
 |Duplicação de código (API)|--|NÃO CONFIGURADO|
 |Percentual de endpoints documentados|-|NÃO CONFIGURADO|
-|Burndown|COLETADO| -- |
+|Burndown|--| -- |
 |Velocity|--|--|
 
 **PMM = QMM / QTM * 100 => (0) * 100 = 0%**
@@ -120,7 +90,7 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 * **Percentual de histórias entregues por sprints**
 Foram 2  histórias entregues de um total de 6 planejadas.
 
-    Numero de histórias entregues / Número de histórias planejadas * 100 = 33%
+    Métrica não coletada, não houve comunicação com a equipe e documentos não foram entregues.
 ---
 
 * **Percentual de código testado**
@@ -141,7 +111,7 @@ Foram 2  histórias entregues de um total de 6 planejadas.
 
 * **Duplicação de código**
     
-    Métrica não coletada por falta de integração com a ferramenta.
+![](imgs/ferramenta/sprint4_avaleasy.jpg)    
 
 ---
 
@@ -161,6 +131,8 @@ Foram 2  histórias entregues de um total de 6 planejadas.
 
 **Burndown Repositório Avaleasy-backend**
 
+Ferramenta não configurada corretamente.
+
 ![](imgs/burndown/sprint4_avaleasy_burndown.png)
 
 **Burndown Repositório API**
@@ -171,9 +143,9 @@ Junto com o backend, imagem anterior.
 
 * **Velocity**
 
-    Métrica não coletada por falta de integração com a ferramenta.
+    Ferramenta não configurada corretamente.
 
-![](imgs/velocity/velocity/sprint4_avaleasey.png)
+![](imgs/velocity/sprint4_avaleasey.png)
 
 
 **Velocity = PC / QP => 0 / 0 = 0**
@@ -184,18 +156,18 @@ Junto com o backend, imagem anterior.
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| 100% | ÓTIMO |
-|Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
-|Percentual de métricas coletadas | 21,05% | RUIM |
+|Percentual de aderência ao processo| - | RUIM |
+|Percentual de artefatos planejados concluídos por sprint| - | RUIM |
+|Percentual de métricas coletadas | 15,78% | RUIM |
 |Percentual de melhoria de métricas| 0% | RUIM |
-|Percentual de histórias entregues por sprints| 33% | RUIM |
+|Percentual de histórias entregues por sprints| - | RUIM |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
 |Percentual de código testado (API)|  | NÃO CONFIGURADO |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
 |Complexidade ciclomática (API) |  | NÃO CONFIGURADO |
-|Número de erros referentes a folha de estilo proposta (APP) | 100% | ÓTIMO |
-|Número de erros referentes a folha de estilo proposta (API) | 100% | ÓTIMO|
-|Duplicação de código (APP) |  | NÃO CONFIGURADO |
+|Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
+|Número de erros referentes a folha de estilo proposta (API) |  | NÃO CONFIGURADO|
+|Duplicação de código (APP) | 6 | REGULAR |
 |Duplicação de código (API) |  | NÃO CONFIGURADO |
 |Percentual de endpoints documentados| - | NÃO CONFIGURADO |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
