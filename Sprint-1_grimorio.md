@@ -10,6 +10,8 @@ Anderson Silva
 
 Ateldy Brasil
 
+Pedro Sales
+
 Weyler Almeida
 
 ### 1.2. Índice de Métricas
