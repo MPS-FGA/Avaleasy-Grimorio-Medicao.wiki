@@ -27,15 +27,15 @@ Rafael Bragança
 |Percentual de código testado (API)|X| Ferramenta não configurada |
 |Complexidade Ciclomática (APP) |X| Ferramenta não configurada |
 |Complexidade Ciclomática (API)|X| Ferramenta não configurada |
-|Número de erros referentes a folha de estilo proposta (APP)|✔| Verificar  |
-|Número de erros referentes a folha de estilo proposta (API)|✔| Verificar |
-|Duplicação de código (APP)|✔| Ferramenta não configurada |
-|Duplicação de código (API)|✔| Ferramenta não configurada |
+|Número de erros referentes a folha de estilo proposta (APP)|X| Ferramenta não configurada  |
+|Número de erros referentes a folha de estilo proposta (API)|X| Ferramenta não configurada |
+|Duplicação de código (APP)|X| Ferramenta não configurada |
+|Duplicação de código (API)|X| Ferramenta não configurada |
 |Percentual de endpoints documentados |X| Ferramenta não configurada |
 |Percentual de comentários no código (APP)|X| Ferramenta não configurada |
-|Percentual de comentários no código (API)|X| Verificar |
-|Burndown|✔| -- |
-|Velocity|✔| -- |
+|Percentual de comentários no código (API)|X| Ferramenta não configurada |
+|Burndown|X| Ferramenta não configurada |
+|Velocity|X| Ferramenta não configurada |
 
 ## 2. Métricas Coletadas
 
@@ -87,7 +87,7 @@ As atividades referentes a requisitos já foram contempladas, pois os requisitos
 
     A **quantidade de métricas coletadas** foi retirada deste documento.
 
-    **No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => ??/18 * 100 = 100%.**
+    **No total, foi planejada a coleta de 19 métricas, de maneira que 19 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 4/19 * 100 = 21,05%.**
 
 ---
 
@@ -100,20 +100,19 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Percentual de aderência ao processo|100%|100%|
 |Percentual de artefatos planejados concluídos por sprint|100%|100%|
 |Percentual de métricas coletadas|--|--|
-|Percentual de melhoria de métricas|28,57%||
-|Percentual de código testado (API)|VERIFICAR||
+|Percentual de melhoria de métricas|28,57%|0%|
+|Percentual de código testado (API)||NÃO CONFIGURADO|
 |Complexidade Ciclomática (APP)||NAO CONFIGURADO|
 |Complexidade Ciclomática (API)|--|NAO CONFIGURADO|
-|Número de erros referentes a folha de estilo proposta|0%|0%|
+|Número de erros referentes a folha de estilo proposta|NÃO CONFIGURADO|NÃO CONFIGURADO|
 |Duplicação de código (APP)|--|NÃO CONFIGURADO|
 |Duplicação de código (API)|--|NÃO CONFIGURADO|
-|Percentual de endpoints documentados|0%|NÃO CONFIGURADO|
+|Percentual de endpoints documentados|-|NÃO CONFIGURADO|
 |Burndown|COLETADO| -- |
 |Velocity|--|--|
 
 **PMM = QMM / QTM * 100 => (0) * 100 = 0%**
 
-Não coletamos dados para essa métrica pois não temos um padrão de comparação, portanto justifica a inexistência de informações.
 
 ---
 
@@ -125,7 +124,7 @@ Foram 2  histórias entregues de um total de 6 planejadas.
 ---
 
 * **Percentual de código testado**
-    Verificar
+    Métrica não coletada por falta de integração com a ferramenta.
 ---
 
 * **Complexidade Ciclomática**
@@ -150,11 +149,7 @@ Foram 2  histórias entregues de um total de 6 planejadas.
 
 * **Percentual de endpoints documentados**
 
-    A quantidade de endpoints documentados foi obtida da documentação da [Avaleasy-backend][Avaleasy-backend].
-
-    A VERIFICAR COM EQUIPE
-
-    <b>PED = QED / QTD * 100 => 0% </b>
+    Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
@@ -193,18 +188,18 @@ Junto com o backend, imagem anterior.
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 100% | ÓTIMO |
 |Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
-|Percentual de métricas coletadas | % |  |
-|Percentual de melhoria de métricas|  |  |
+|Percentual de métricas coletadas | 21,05% | RUIM |
+|Percentual de melhoria de métricas| 0% | RUIM |
 |Percentual de histórias entregues por sprints| 33% | RUIM |
-|Percentual de código testado (APP)|  | VERIFICAR |
-|Percentual de código testado (API)|  | VERIFICAR |
+|Percentual de código testado (APP)|  | NÃO CONFIGURADO |
+|Percentual de código testado (API)|  | NÃO CONFIGURADO |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
 |Complexidade ciclomática (API) |  | NÃO CONFIGURADO |
 |Número de erros referentes a folha de estilo proposta (APP) | 100% | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (API) | 100% | ÓTIMO|
 |Duplicação de código (APP) |  | NÃO CONFIGURADO |
 |Duplicação de código (API) |  | NÃO CONFIGURADO |
-|Percentual de endpoints documentados| 0% | RUIM |
+|Percentual de endpoints documentados| - | NÃO CONFIGURADO |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
 |Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
