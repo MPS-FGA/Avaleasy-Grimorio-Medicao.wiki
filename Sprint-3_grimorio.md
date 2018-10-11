@@ -27,7 +27,7 @@ Rafael Bragança
 |Percentual de código testado (APP)| X | FERRAMENTA NÃO CONFIGURADA |
 |Complexidade Ciclomática (APP) | X | FERRAMENTA NÃO CONFIGURADA |
 |Número de erros referentes a folha de estilo proposta (APP)|X| FERRAMENTA NÃO CONFIGURADA |
-|Duplicação de código (APP)| X | FERRAMENTA NÃO CONFIGURADA |
+|Duplicação de código (APP)| ✔ | -- |
 |Percentual de endpoints documentados |X| NÃO SE APLICA |
 |Percentual de comentários no código* (APP)|X| FERRAMENTA NÃO CONFIGURADA |
 |Burndown|X| FERRAMENTA NÃO CONFIGURADA CORRETAMENTE |
