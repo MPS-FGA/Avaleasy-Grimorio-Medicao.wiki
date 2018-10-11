@@ -26,21 +26,21 @@ Rafael Bragança
 |Percentual de código testado (API)|X| Ferramenta não configurada |
 |Complexidade Ciclomática (APP) |X| Ferramenta não configurada |
 |Complexidade Ciclomática (API)|X| Ferramenta não configurada |
-|Número de erros referentes a folha de estilo proposta (APP)|✔| Verificar  |
-|Número de erros referentes a folha de estilo proposta (API)|✔| Verificar |
-|Duplicação de código (APP)|✔| Ferramenta não configurada |
-|Duplicação de código (API)|✔| Ferramenta não configurada |
+|Número de erros referentes a folha de estilo proposta (APP)|X| Ferramenta não configurada  |
+|Número de erros referentes a folha de estilo proposta (API)|X| Ferramenta não configurada |
+|Duplicação de código (APP)|X| Ferramenta não configurada |
+|Duplicação de código (API)|X| Ferramenta não configurada |
 |Percentual de endpoints documentados |X| Ferramenta não configurada |
 |Percentual de comentários no código (APP)|X| Ferramenta não configurada |
-|Percentual de comentários no código (API)|X| -- |
-|Burndown|X| -- |
-|Velocity|X| -- |
+|Percentual de comentários no código (API)|X| Ferramenta não configurada |
+|Burndown|X| Ferramenta não configurada |
+|Velocity|X| Ferramenta não configurada |
 
 ## 2. Métricas Coletadas
 
 * **Percentual de aderência ao processo**
 
-A **quantidade de atividades planejadas para a sprint** foi coletada do conjunto de atividades definidas no [processo de desenvolvimento][processo de desenvolvimento].
+A **quantidade de atividades planejadas para a sprint** foi coletada do conjunto de atividades definidas no processo de desenvolvimento.
 A **quantidade de atividades realizadas** foi coletada com uma entrevista com um dos membros da equipe de desenvolvimento.
 
 | Atividade | Realizada? |
@@ -85,7 +85,7 @@ A **quantidade de métricas planejadas** foi retirada do [Planejamento das Colet
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => ??/18 * 100 = 100%.**
+**No total, foi planejada a coleta de 19 métricas, de maneira que 19 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 4/19 * 100 = 21,05%.**
 
 ---
 
@@ -137,9 +137,7 @@ Não coletamos dados para essa métrica pois não temos um padrão de comparaç�
 
 * **Número de erros referentes a folha de estilo proposta**
 
-    O número de erros foi obtido através da análise realizada pela ferramenta [eslint][eslint] incluída na integração contínua.
-
-    **O número de erros encontrados pelo [eslint][eslint] no [Repositório do avaleasy-backend][Repositório do avaleasy-backend] foi 0%**.
+    Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
@@ -191,9 +189,9 @@ Junto com o backend, imagem anterior.
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 90,9% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 33% | RUIM |
-|Percentual de métricas coletadas | % |  |
+|Percentual de métricas coletadas | 21,05% |  |
 |Percentual de melhoria de métricas| NÃO SE APLICA | |
-|Percentual de histórias entregues por sprints| 28.57%| RUIM |
+|Percentual de histórias entregues por sprints| 28,57%| RUIM |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
 |Percentual de código testado (API)|  | NÃO CONFIGURADO |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
@@ -202,7 +200,7 @@ Junto com o backend, imagem anterior.
 |Número de erros referentes a folha de estilo proposta (API) | 100% | ÓTIMO|
 |Duplicação de código (APP) |  | NÃO CONFIGURADO |
 |Duplicação de código (API) |  | NÃO CONFIGURADO |
-|Percentual de endpoints documentados| 0% | RUIM |
+|Percentual de endpoints documentados|  | NÃO CONFIGURADO |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
 |Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
