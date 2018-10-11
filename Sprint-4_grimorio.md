@@ -153,7 +153,7 @@ Ferramenta não configurada corretamente.
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
 |Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
-|Duplicação de código (APP) | 6 | REGULAR |
+|Duplicação de código (APP) | 17 | REGULAR |
 |Percentual de endpoints documentados|  | NÃO SE APLICA |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
 |Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
