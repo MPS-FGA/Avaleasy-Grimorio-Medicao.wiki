@@ -1,8 +1,8 @@
 ## 1. Identificadores da Sprint
 
-* Número da Sprint: 2
+* Número da Sprint: 3
 * Planejamento da Sprint:
-* Data: 18/09/2018 até 25/09/2018
+* Data: 25/09/2018 até 02/10/2018
 
 ### 1.1 Responsáveis
 
