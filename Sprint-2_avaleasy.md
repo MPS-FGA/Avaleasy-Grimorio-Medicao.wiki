@@ -10,6 +10,8 @@ Anderson Silva
 
 Ateldy Brasil
 
+Pedro Sales
+
 Rafael Bragança
 
 ### 1.2. Índice de Métricas
