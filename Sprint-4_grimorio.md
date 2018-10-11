@@ -16,18 +16,18 @@ Rafael Bragança
 
 | Métrica | Coletada? | Justificativa |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| ✔ | -- |
-|Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
+|Percentual de aderência ao processo| X | Documentos não encontrados |
+|Percentual de artefatos planejados concluídos por sprint| X | Documentos não encontrados |
 |Percentual de métricas coletadas| ✔ | -- |
 |Percentual de melhoria de métricas| ✔ | -- |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no Plano de Medição |
-|Percentual de histórias entregues por sprints|✔| -- |
+|Percentual de histórias entregues por sprints|X| Documentos não encontrados |
 |Percentual de código testado (APP)| X | FERRAMENTA NÃO CONFIGURADA |
 |Complexidade Ciclomática (APP) | X | FERRAMENTA NÃO CONFIGURADA |
 |Número de erros referentes a folha de estilo proposta (APP)|X| FERRAMENTA NÃO CONFIGURADA |
-|Duplicação de código (APP)| X | FERRAMENTA NÃO CONFIGURADA |
+|Duplicação de código (APP)| ✔ | -- |
 |Percentual de endpoints documentados |X| NÃO SE APLICA |
-|Percentual de comentários no código* (APP)|X| FERRAMENTA NÃO CONFIGURADA |
+|Percentual de comentários no código (APP)|X| FERRAMENTA NÃO CONFIGURADA |
 |Burndown| X | FERRAMENTA NÃO CONFIGURADA CORRETAMENTE |
 |Velocity| X | FERRAMENTA NÃO CONFIGURADA CORRETAMENTE |
 
@@ -36,53 +36,25 @@ Rafael Bragança
 
 * **Percentual de aderência ao processo**
 
-A **quantidade de atividades planejadas para a sprint** foi coletada do conjunto de atividades definidas no processo de desenvolvimento.
-A **quantidade de atividades realizadas** foi coletada com uma entrevista com um dos membros da equipe de desenvolvimento.
 
-| Atividade | Realizada? |
-|:--:|:--:|
-|Elicitar Requisitos|✔|
-|Analisar Requisitos|✔|
-|Refinar Requisitos|✔|
-|Documentar Requisitos|✔|
-|Validar Requisitos*|✔|
-|Planejar Sprint|✔|
-|Desenvolver|✔|
-|Testar|x|
-|Realizar reunião com a equipe|✔|
-|Revisar|✔|
-|Realizar Retrospectiva|✔|
-
-
-
-**QPS = 10, QAR = 11; PAP = 10/11 * 100 => 90,9%**
+Métrica não coletada, não houve comunicação com a equipe e documentos não foram entregues.
 
 ---
 
 * **Percentual de artefatos planejados concluídos por sprint**
 
-A **quantidade de artefatos planejados** foi coletada do [Processo de Desenvolvimento][processo de desenvolvimento].
-A **quantidade de artefatos concluídos** foi coletada deste repositório.
+Métrica não coletada, não houve comunicação com a equipe e documentos não foram entregues.
 
-|Artefato|Concluído?|
-|:--:|:--:|
-|Backlog da Sprint|✔|
-|Testes de Software|x|
-|Incremento de Software|✔|
-
-**QAP = 3, QAC = 2. PAP = 2/3 * 100 = 66%**
 
 ---
 
 * **Percentual de métricas coletadas**
 
-A **quantidade de métricas planejadas** foi retirada do Planejamento das Coletas e do Plano GQM.
-
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
 ---
 
-QMC / QMP * 100 => 5/12 * 100 = 41,6%.**
+QMC / QMP * 100 => 3/12 * 100 = 25%.**
 
 ---
 
@@ -91,13 +63,13 @@ QMC / QMP * 100 => 5/12 * 100 = 41,6%.**
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|90.9%|90.9%|
-|Percentual de artefatos planejados concluídos por sprint|33%|66%|
-|Percentual de métricas coletadas|33%|41,6%|
-|Percentual de melhoria de métricas|--|75%|
-|Percentual de histórias entregues por sprints| 25%| 66% |
+|Percentual de aderência ao processo|90.9%|--|
+|Percentual de artefatos planejados concluídos por sprint|66%|--|
+|Percentual de métricas coletadas|41,6%|25%|
+|Percentual de melhoria de métricas|75%|--|
+|Percentual de histórias entregues por sprints| 66%| -- |
 |Percentual de código testado (APP)|--|--|
-|Complexidade Ciclomática (APP)|--|--|
+|Complexidade Ciclomática (APP)|--|2|
 |Número de erros referentes a folha de estilo proposta|--|--|
 |Duplicação de código (APP)|--|--|
 |Percentual de endpoints documentados|NÃO SE APLICA||
@@ -105,9 +77,8 @@ QMC / QMP * 100 => 5/12 * 100 = 41,6%.**
 ---
 
 * **Percentual de histórias entregues por sprints**
-Foram 2  histórias entregues de um total de 3 planejadas.
 
-Numero de histórias entregues / Número de histórias planejadas * 100 = 66%
+Métrica não coletada, não houve comunicação com a equipe e documentos não foram entregues.
 
 
 ---
@@ -132,7 +103,10 @@ Métrica não coletada por falta de integração com a ferramenta.
 
 * **Duplicação de código**
 
-Métrica não coletada por falta de integração com a ferramenta.
+
+![](imgs/ferramenta/sprint4_grimorio.jpg)
+
+A ferramenta atesta duplicação 6.
 
 ---
 
@@ -152,7 +126,7 @@ Métrica não coletada por falta de integração com a ferramenta.
 
 Ferramenta não configurada corretamente.
 
-![](imgs/burndown/sprint2_grimorio.png)
+
 
 ---
 
@@ -170,35 +144,18 @@ Ferramenta não configurada corretamente.
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| 90.9% | BOM |
-|Percentual de artefatos planejados concluídos por sprint| 66% | REGULAR |
-|Percentual de métricas coletadas | 41,6% |  |
-|Percentual de melhoria de métricas| 75% | |
-|Percentual de histórias entregues por sprints| 66%| REGULAR |
+|Percentual de aderência ao processo| -- | -- |
+|Percentual de artefatos planejados concluídos por sprint| -- | -- |
+|Percentual de métricas coletadas | -- | -- |
+|Percentual de melhoria de métricas| 0% | RUIM |
+|Percentual de histórias entregues por sprints| -- | --  |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
 |Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
-|Duplicação de código (APP) |  | NÃO CONFIGURADO |
+|Duplicação de código (APP) | 6 | REGULAR |
 |Percentual de endpoints documentados|  | NÃO SE APLICA |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
 |Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
-\* = Não existe folha de etilo configurada na integração contínua da API.
-
-\*** = Não há indicador para essa porcentagem. 
-
+ 
 ---
-
-[Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
-[Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM  
-[Apolo]:https://github.com/orgs/UnbFeelings/teams/apolo
-[Template para resultado de métricas por sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint
-[processo de desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento
-[Planejamento da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-02
-[Repositório da API]:https://github.com/UnbFeelings/unb-feelings-api
-[Repositório do APP]:https://github.com/UnbFeelings/unb-feelings-web-app
-[Revisão e Retrospectiva da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-2
-[coveralls]:https://coveralls.io/github/UnbFeelings/
-[sonar]:https://www.sonarqube.org/
-[eslint]:https://eslint.org/
-[7cfd9cbc1a]:https://github.com/UnbFeelings/unb-feelings-api/tree/7cfd9cbc1a16478e38080a0dc92f43711b5e0695
