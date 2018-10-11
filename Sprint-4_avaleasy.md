@@ -156,11 +156,11 @@ Junto com o backend, imagem anterior.
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| - | RUIM |
-|Percentual de artefatos planejados concluídos por sprint| - | RUIM |
+|Percentual de aderência ao processo| -- | -- |
+|Percentual de artefatos planejados concluídos por sprint| -- | -- |
 |Percentual de métricas coletadas | 15,78% | RUIM |
 |Percentual de melhoria de métricas| 0% | RUIM |
-|Percentual de histórias entregues por sprints| - | RUIM |
+|Percentual de histórias entregues por sprints| -- | -- |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
 |Percentual de código testado (API)|  | NÃO CONFIGURADO |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
