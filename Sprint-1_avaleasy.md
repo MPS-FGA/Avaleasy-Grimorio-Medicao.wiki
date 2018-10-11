@@ -189,7 +189,7 @@ Junto com o backend, imagem anterior.
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 90,9% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 33% | RUIM |
-|Percentual de métricas coletadas | 21,05% |  |
+|Percentual de métricas coletadas | 21,05% | RUIM |
 |Percentual de melhoria de métricas| NÃO SE APLICA | |
 |Percentual de histórias entregues por sprints| 28,57%| RUIM |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
