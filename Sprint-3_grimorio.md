@@ -1,6 +1,6 @@
 ## 1. Identificadores da Sprint
 
-* Número da Sprint: 2
+* Número da Sprint: 3
 * Planejamento da Sprint:
 * Data: 18/09/2018 até 25/09/2018
 
@@ -28,10 +28,9 @@ Rafael Bragança
 |Duplicação de código (APP)| X | FERRAMENTA NÃO CONFIGURADA |
 |Percentual de endpoints documentados |X| NÃO SE APLICA |
 |Percentual de comentários no código* (APP)|X| FERRAMENTA NÃO CONFIGURADA |
-|Burndown|✔| VERIFICAR |
-|Velocity|✔| VERIFICAR |
+|Burndown|X| FERRAMENTA NÃO CONFIGURADA CORRETAMENTE |
+|Velocity|X| FERRAMENTA NÃO CONGIGURADA CORRETAMENTE |
 
-* = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
 
 ## 2. Métricas Coletadas
 
@@ -42,11 +41,11 @@ A **quantidade de atividades realizadas** foi coletada a partir do repositório 
 
 | Atividade | Realizada? |
 |:--:|:--:|
-|Elicitar Requisitos*|✔|
+|Elicitar Requisitos|✔|
 |Analisar Requisitos|✔|
 |Refinar Requisitos|✔|
 |Documentar Requisitos|✔|
-|Validar Requisitos*|✔|
+|Validar Requisitos|✔|
 |Planejar Sprint|✔|
 |Desenvolver|✔|
 |Testar|x|
@@ -54,7 +53,6 @@ A **quantidade de atividades realizadas** foi coletada a partir do repositório 
 |Revisar|✔|
 |Realizar Retrospectiva|✔|
 
-* A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade.
 
 **QPS = 10, QAR = 11; PAP = 10/11 * 100 => 90,9%**
 
@@ -62,7 +60,7 @@ A **quantidade de atividades realizadas** foi coletada a partir do repositório 
 
 * **Percentual de artefatos planejados concluídos por sprint**
 
-A **quantidade de artefatos planejados** foi coletada do [Processo de Desenvolvimento][processo de desenvolvimento].
+A **quantidade de artefatos planejados** foi coletada do Processo de Desenvolvimento.
 A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 |Artefato|Concluído?|
@@ -77,88 +75,96 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 * **Percentual de métricas coletadas**
 
-A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas][plano de medição] e do [Plano GQM][Plano GQM].
+A **quantidade de métricas planejadas** foi retirada do Planejamento das Coletas e do Plano GQM.
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 18/18 * 100 = 100%.**
+---
+
+QMC / QMP * 100 => 5/12 * 100 = 41,6%.**
 
 ---
 
 * **Percentual de melhoria de métricas**
 
-As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na tabela abaixo. As métricas não citadas ou não melhoraram, ou se mantiveram ruins.
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|90.9%|90.9%|
+|Percentual de aderência ao processo|90.9%|90,9%|
 |Percentual de artefatos planejados concluídos por sprint|66%|66%|
-|Percentual de métricas coletadas|%|%|
-|Percentual de melhoria de métricas|9%|0%|
-|Percentual de código testado (APP)|0%|0%|
-|Complexidade Ciclomática (APP)|||
-|Número de erros referentes a folha de estilo proposta|||
-|Duplicação de código (APP)|||
+|Percentual de métricas coletadas|41,6%|41,6%|
+|Percentual de melhoria de métricas|75%|25%|
+|Percentual de histórias entregues por sprints| 66%| 80% |
+|Percentual de código testado (APP)||NÃO CONFIGURADO|
+|Complexidade Ciclomática (APP)||NÃO CONFIGURADO|
+|Número de erros referentes a folha de estilo proposta||NÃO CONFIGURADO|
+|Duplicação de código (APP)||NÃO CONFIGURADO|
 |Percentual de endpoints documentados|NÃO SE APLICA||
-|Burndown|--| |
-|Velocity|||
+|Burndown|| NÃO CONFIGURADO|
+|Velocity|| NÃO CONFIGURADO|
 
-PMM = QMM / QTM * 100 => (0) * 100 = 0%
-Não coletamos dados para essa métrica pois não temos um padrão de comparação, portanto justifica a inexistência de informações.
 ---
 
 
 * **Percentual de histórias entregues por sprints**
 Foram 4 histórias entregues de um total de 5 planejadas.
 
-* *Numero de histórias entregues / Número de histórias planejadas * 100 = 80%
+Numero de histórias entregues / Número de histórias planejadas * 100 = 80%
 
 
 ---
 
 * **Percentual de código testado**
-* ***Métrica não coletada por falta de integração com a ferramenta.
+
+Métrica não coletada por falta de integração com a ferramenta.
+
 ---
 
 * **Complexidade Ciclomática**
-* ***Métrica não coletada por falta de integração com a ferramenta.
+
+Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Número de erros referentes a folha de estilo proposta**
 
-* ***Métrica não coletada por falta de integração com a ferramenta.
+Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Duplicação de código**
-* ***Métrica não coletada por falta de integração com a ferramenta.
+
+Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Percentual de endpoints documentados**
+
 Não se aplica.
 
 ---
 
 * **Percentual de comentários no código**
 
-* ***Métrica não coletada por falta de integração com a ferramenta.
+Métrica não coletada por falta de integração com a ferramenta.
+
 ---
 
 * **Burndown**
 
-* ***Métrica não coletada por falta de integração com a ferramenta.
+Ferramenta não configurada corretamente.
+
+![](imgs/burndown/sprint3_grimorio.png)
 
 ---
 
 * **Velocity**
 
-* ***Métrica não coletada por falta de integração com a ferramenta.
+Ferramenta não configurada corretamente.
+
+![](imgs/velocity/realese_velocity_grimorio.png)
 
 
-
-**Velocity = PC / QP => 0 / 0 = 0**
 
 ---
 
@@ -168,8 +174,8 @@ Não se aplica.
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 90.9% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 66% | REGULAR |
-|Percentual de métricas coletadas |  |  |
-|Percentual de melhoria de métricas| FAZERS | |
+|Percentual de métricas coletadas | 41,6% | RUIM |
+|Percentual de melhoria de métricas| 25% | RUIM |
 |Percentual de histórias entregues por sprints| 80%| BOM |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
 |Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
@@ -177,11 +183,8 @@ Não se aplica.
 |Duplicação de código (APP) |  | NÃO CONFIGURADO |
 |Percentual de endpoints documentados|  | NÃO SE APLICA |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
-|Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
-\* = Não existe folha de etilo configurada na integração contínua da API.
 
-\*** = Não há indicador para essa porcentagem.
 
 ---
 

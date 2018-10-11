@@ -76,8 +76,6 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 * **Percentual de métricas coletadas**
 
-A **quantidade de métricas planejadas** foi retirada do Planejamento das Coletas e do Plano GQM.
-
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
 ---
@@ -172,7 +170,7 @@ Ferramenta não configurada corretamente.
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 90.9% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 66% | REGULAR |
-|Percentual de métricas coletadas | 41,6% |  |
+|Percentual de métricas coletadas | 41,6% | RUIM |
 |Percentual de melhoria de métricas| 75% | |
 |Percentual de histórias entregues por sprints| 66%| REGULAR |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
