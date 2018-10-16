@@ -24,7 +24,7 @@ Rafael Bragança
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no Plano de Medição |
 |Percentual de histórias entregues por sprints|X| Documentos não encontrados |
 |Percentual de código testado (APP)| X | FERRAMENTA NÃO CONFIGURADA |
-|Complexidade Ciclomática (APP) | X | FERRAMENTA NÃO CONFIGURADA |
+|Complexidade Ciclomática (APP) | ✔ | -- |
 |Número de erros referentes a folha de estilo proposta (APP)|X| FERRAMENTA NÃO CONFIGURADA |
 |Duplicação de código (APP)| ✔ | -- |
 |Percentual de endpoints documentados |X| NÃO SE APLICA |
@@ -55,7 +55,7 @@ A **quantidade de métricas coletadas** foi retirada deste documento.
 
 ---
 
-QMC / QMP * 100 => 3/12 * 100 = 25%.**
+QMC / QMP * 100 => 4/12 * 100 = 33,3%.**
 
 ---
 
@@ -70,9 +70,9 @@ QMC / QMP * 100 => 3/12 * 100 = 25%.**
 |Percentual de melhoria de métricas|75%|--|
 |Percentual de histórias entregues por sprints| 66%| -- |
 |Percentual de código testado (APP)|--|--|
-|Complexidade Ciclomática (APP)|--|2|
+|Complexidade Ciclomática (APP)|0|0|
 |Número de erros referentes a folha de estilo proposta|--|--|
-|Duplicação de código (APP)|--|--|
+|Duplicação de código (APP)|6|17|
 |Percentual de endpoints documentados|NÃO SE APLICA||
 
 ---
@@ -90,24 +90,16 @@ Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
-* **Complexidade Ciclomática**
-
-Métrica não coletada por falta de integração com a ferramenta.
-
----
-
 * **Número de erros referentes a folha de estilo proposta**
 
 Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
-* **Duplicação de código**
+* **Duplicação de código e Complexidade Ciclomática**
 
 
 ![](imgs/ferramenta/sprint4_grimorio.jpg)
-
-A ferramenta atesta duplicação 17.
 
 ---
 
@@ -151,7 +143,7 @@ Ferramenta não configurada corretamente.
 |Percentual de melhoria de métricas| 0% | RUIM |
 |Percentual de histórias entregues por sprints| -- | --  |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
-|Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
+|Complexidade ciclomática (APP) | 0 | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
 |Duplicação de código (APP) | 17 | REGULAR |
 |Percentual de endpoints documentados|  | NÃO SE APLICA |
