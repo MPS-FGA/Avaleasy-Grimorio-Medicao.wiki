@@ -105,9 +105,11 @@ Foram 2  histórias entregues de um total de 6 planejadas.
 
 ---
 
-* **Duplicação de código**
+* **Duplicação de código e Complexidade Ciclomática**
     
 ![](imgs/ferramenta/sprint4_avaleasy.jpg)    
+![](imgs/ferramenta/sprint4_app_avaleasy.jpg)    
+
 
 ---
 
