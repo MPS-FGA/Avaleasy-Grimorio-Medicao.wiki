@@ -27,12 +27,12 @@ Rafael Bragança
 |Percentual de histórias entregues por sprints|X| -- |
 |Percentual de código testado (APP)|X| Ferramenta não configurada |
 |Percentual de código testado (API)|X| Ferramenta não configurada |
-|Complexidade Ciclomática (APP) |X| Ferramenta não configurada |
-|Complexidade Ciclomática (API)|X| Ferramenta não configurada |
+|Complexidade Ciclomática (APP) |✔| -- |
+|Complexidade Ciclomática (API)|✔| -- |
 |Número de erros referentes a folha de estilo proposta (APP)|X| Ferramenta não configurada  |
 |Número de erros referentes a folha de estilo proposta (API)|X| Ferramenta não configurada |
-|Duplicação de código (APP)|✔| Ferramenta não configurada |
-|Duplicação de código (API)|X| Ferramenta não configurada |
+|Duplicação de código (APP)|✔| -- |
+|Duplicação de código (API)|✔| -- |
 |Percentual de endpoints documentados |X| Ferramenta não configurada |
 |Percentual de comentários no código (APP)|X| Ferramenta não configurada |
 |Percentual de comentários no código (API)|X| Ferramenta não configurada |
@@ -59,7 +59,7 @@ Rafael Bragança
 
     A **quantidade de métricas coletadas** foi retirada deste documento.
 
-    **No total, foi planejada a coleta de 19 métricas, de maneira que 19 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 3/19 * 100 = 15,78%.**
+    **No total, foi planejada a coleta de 19 métricas, de maneira que 19 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 6/19 * 100 = 31,57%.**
 
 ---
 
@@ -74,11 +74,11 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Percentual de métricas coletadas|21,05%|15,78%|
 |Percentual de melhoria de métricas|0%|0%|
 |Percentual de código testado (API)||NÃO CONFIGURADO|
-|Complexidade Ciclomática (APP)|NAO CONFIGURADO|6|
-|Complexidade Ciclomática (API)|--|NAO CONFIGURADO|
+|Complexidade Ciclomática (APP)|2|-|
+|Complexidade Ciclomática (API)|0|-|
 |Número de erros referentes a folha de estilo proposta|NÃO CONFIGURADO|NÃO CONFIGURADO|
-|Duplicação de código (APP)|--|NÃO CONFIGURADO|
-|Duplicação de código (API)|--|NÃO CONFIGURADO|
+|Duplicação de código (APP)|2|-|
+|Duplicação de código (API)|6|-|
 |Percentual de endpoints documentados|-|NÃO CONFIGURADO|
 |Burndown|--| -- |
 |Velocity|--|--|
@@ -97,12 +97,6 @@ Foram 2  histórias entregues de um total de 6 planejadas.
 
 * **Percentual de código testado**
     Métrica não coletada por falta de integração com a ferramenta.
----
-
-* **Complexidade Ciclomática**
-    
-    Métrica não coletada por falta de integração com a ferramenta.
-
 ---
 
 * **Número de erros referentes a folha de estilo proposta**
@@ -165,12 +159,12 @@ Junto com o backend, imagem anterior.
 |Percentual de histórias entregues por sprints| -- | -- |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
 |Percentual de código testado (API)|  | NÃO CONFIGURADO |
-|Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
-|Complexidade ciclomática (API) |  | NÃO CONFIGURADO |
+|Complexidade ciclomática (APP) | 0 | ÓTIMO |
+|Complexidade ciclomática (API) | 2 | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
 |Número de erros referentes a folha de estilo proposta (API) |  | NÃO CONFIGURADO|
-|Duplicação de código (APP) | 6 | REGULAR |
-|Duplicação de código (API) |  | NÃO CONFIGURADO |
+|Duplicação de código (APP) | 2 | REGULAR |
+|Duplicação de código (API) | 6 | REGULAR |
 |Percentual de endpoints documentados| - | NÃO CONFIGURADO |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
 |Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
