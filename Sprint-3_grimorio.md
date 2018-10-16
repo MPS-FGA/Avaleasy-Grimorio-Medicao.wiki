@@ -122,22 +122,15 @@ Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
-* **Complexidade Ciclomática**
-
-Métrica colhida pela ferramenta ESlint em integração com Codeclimate. Não foi identificada issue de complexidade ciclomática.
----
-
 * **Número de erros referentes a folha de estilo proposta**
 
 Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
-* **Duplicação de código**
+* **Duplicação de código e Complexidade Ciclomática**
 
 ![](imgs/ferramenta/sprint3_grimorio.jpg)
-
-A ferramenta atesta duplicação 6.
 
 ---
 
@@ -181,7 +174,7 @@ Ferramenta não configurada corretamente.
 |Percentual de melhoria de métricas| 25% | RUIM |
 |Percentual de histórias entregues por sprints| 80%| BOM |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
-|Complexidade ciclomática (APP) |  | NÃO CONFIGURADO |
+|Complexidade ciclomática (APP) | 0 | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
 |Duplicação de código (APP) | 6 | REGULAR |
 |Percentual de endpoints documentados|  | NÃO SE APLICA |
