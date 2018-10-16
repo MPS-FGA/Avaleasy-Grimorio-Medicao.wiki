@@ -94,7 +94,7 @@ QMC / QMP * 100 => 7/12 * 100 = 58,3%.**
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo|90.9%|90,9%|
 |Percentual de artefatos planejados concluídos por sprint|66%|66%|
-|Percentual de métricas coletadas|41,6%|41,6%|
+|Percentual de métricas coletadas|41,6%|63,6%|
 |Percentual de melhoria de métricas|75%|25%|
 |Percentual de histórias entregues por sprints| 66%| 80% |
 |Percentual de código testado (APP)||NÃO CONFIGURADO|
@@ -118,13 +118,13 @@ Numero de histórias entregues / Número de histórias planejadas * 100 = 80%
 
 * **Percentual de código testado**
 
-Métrica não coletada por falta de integração com a ferramenta.
+Métrica não coletada, projeto não possui testes.
 
 ---
 
 * **Número de erros referentes a folha de estilo proposta**
 
-Métrica não coletada por falta de integração com a ferramenta.
+Métrica não coletada, projeto não possui folha de estilo.
 
 ---
 
@@ -170,7 +170,7 @@ Ferramenta não configurada corretamente.
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 90.9% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 66% | REGULAR |
-|Percentual de métricas coletadas | 41,6% | RUIM |
+|Percentual de métricas coletadas | 63,6% | REGULAR |
 |Percentual de melhoria de métricas| 25% | RUIM |
 |Percentual de histórias entregues por sprints| 80%| BOM |
 |Percentual de código testado (APP)|  | NÃO CONFIGURADO |
