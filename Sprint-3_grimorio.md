@@ -83,7 +83,7 @@ A **quantidade de métricas coletadas** foi retirada deste documento.
 
 ---
 
-QMC / QMP * 100 => 5/12 * 100 = 41,6%.**
+QMC / QMP * 100 => 7/12 * 100 = 58,3%.**
 
 ---
 
@@ -124,8 +124,7 @@ Métrica não coletada por falta de integração com a ferramenta.
 
 * **Complexidade Ciclomática**
 
-Métrica não coletada por falta de integração com a ferramenta.
-
+Métrica colhida pela ferramenta ESlint em integração com Codeclimate. Não foi identificada issue de complexidade ciclomática.
 ---
 
 * **Número de erros referentes a folha de estilo proposta**
