@@ -74,11 +74,11 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Percentual de métricas coletadas|21,05%|15,78%|
 |Percentual de melhoria de métricas|0%|0%|
 |Percentual de código testado (API)||NÃO CONFIGURADO|
-|Complexidade Ciclomática (APP)|2|-|
-|Complexidade Ciclomática (API)|0|-|
+|Complexidade Ciclomática (APP)|NÃO CONFIGURADO|2|
+|Complexidade Ciclomática (API)|NÃO CONFIGURADO|0|
 |Número de erros referentes a folha de estilo proposta|NÃO CONFIGURADO|NÃO CONFIGURADO|
-|Duplicação de código (APP)|2|-|
-|Duplicação de código (API)|6|-|
+|Duplicação de código (APP)|NÃO CONFIGURADO|2|
+|Duplicação de código (API)|NÃO CONFIGURADO|6|
 |Percentual de endpoints documentados|-|NÃO CONFIGURADO|
 |Burndown|--| -- |
 |Velocity|--|--|
