@@ -25,7 +25,7 @@ Rafael Bragança
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
 |Percentual de histórias entregues por sprints|✔| -- |
 |Percentual de código testado (APP)| X | FERRAMENTA NÃO CONFIGURADA |
-|Complexidade Ciclomática (APP) | X | FERRAMENTA NÃO CONFIGURADA |
+|Complexidade Ciclomática (APP) | ✔ | -- |
 |Número de erros referentes a folha de estilo proposta (APP)|X| FERRAMENTA NÃO CONFIGURADA |
 |Duplicação de código (APP)| ✔ | -- |
 |Percentual de endpoints documentados |X| NÃO SE APLICA |
@@ -98,9 +98,9 @@ QMC / QMP * 100 => 5/12 * 100 = 41,6%.**
 |Percentual de melhoria de métricas|75%|25%|
 |Percentual de histórias entregues por sprints| 66%| 80% |
 |Percentual de código testado (APP)||NÃO CONFIGURADO|
-|Complexidade Ciclomática (APP)||NÃO CONFIGURADO|
+|Complexidade Ciclomática (APP)|NÃO CONFIGURADO|0|
 |Número de erros referentes a folha de estilo proposta||NÃO CONFIGURADO|
-|Duplicação de código (APP)||NÃO CONFIGURADO|
+|Duplicação de código (APP)|NÃO CONFIGURADO|6|
 |Percentual de endpoints documentados|NÃO SE APLICA||
 |Burndown|| NÃO CONFIGURADO|
 |Velocity|| NÃO CONFIGURADO|
