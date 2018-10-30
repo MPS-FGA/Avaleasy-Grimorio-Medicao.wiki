@@ -90,7 +90,23 @@ Foram 0  histórias entregues de um total de 6 planejadas.
 
 ---
 
-* **Duplicação de código e Complexidade Ciclomática**  
+* **Duplicação de código e Complexidade Ciclomática** 
+
+
+**Avaleasy Backend** 
+
+![](imgs/ferramenta/sprint5_avaleasybackend_complexidade_duplicacao.jpg) 
+
+Complexidade Ciclomática: 0
+Duplicação de Código: 6
+
+**Avaleasy App**
+
+
+![](imgs/ferramenta/sprint5_avaleasyapp_complexidade_duplicacao.jpg)
+
+Complexidade Ciclomática: 2
+Duplicação de Código: 2
 
 ---
 
