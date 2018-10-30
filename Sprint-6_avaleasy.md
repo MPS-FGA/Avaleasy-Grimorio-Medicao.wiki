@@ -14,6 +14,27 @@ Pedro Sales
 
 ### 1.2. Índice de Métricas
 
+| Métrica | Coletada? | Justificativa |
+|:--:|:--:|:--:|
+|Percentual de aderência ao processo| ✔ | -- |
+|Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
+|Percentual de métricas coletadas| ✔ | -- |
+|Percentual de melhoria de métricas| ✔ | -- |
+|Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no plano de medição |
+|Percentual de histórias entregues por sprints|✔| -- |
+|Percentual de código testado (Avaleasy App)|X| Ferramenta não configurada |
+|Percentual de código testado (Avaleasy Backend)|X| Ferramenta não configurada |
+|Complexidade Ciclomática (Avaleasy APP) |✔| -- |
+|Complexidade Ciclomática (Avaleady Backend)|✔| -- |
+|Número de erros referentes a folha de estilo proposta (Avaleasy APP)|X| Ferramenta não configurada  |
+|Número de erros referentes a folha de estilo proposta (Avaleady Backend)|X| Ferramenta não configurada |
+|Duplicação de código (Avaleasy APP)|✔| -- |
+|Duplicação de código (Avaleasy Backend)|✔| -- |
+|Percentual de endpoints documentados |X| Ferramenta não configurada |
+|Percentual de comentários no código (Avaleasy APP)|X| Ferramenta não configurada |
+|Percentual de comentários no código (Avaleasy Backend)|X| Ferramenta não configurada |
+|Burndown|✔| -- |
+|Velocity|✔| -- |
 
 ## 2. Métricas Coletadas
 
@@ -61,15 +82,42 @@ As atividades referentes a requisitos já foram contempladas, pois os requisitos
 
 * **Percentual de métricas coletadas**
 
-    A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o) e do [Plano GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM).
+A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o) e do [Plano GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM).
 
-    A **quantidade de métricas coletadas** foi retirada deste documento.
+A **quantidade de métricas coletadas** foi retirada deste documento.
+
+**No total, foi planejada a coleta de 19 métricas, de maneira que 11 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 11/19 * 100 = 57,89%.**
 
 ---
 
 * **Percentual de melhoria de métricas**
 
+
 As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na tabela abaixo. As métricas não citadas ou não melhoraram, ou se mantiveram ruins.
+
+|Métrica|Valor Sprint Anterior| Valor Atual|
+|:--:|:--:|:--:|
+|Percentual de aderência ao processo|81,81%|100%|
+|Percentual de artefatos planejados concluídos por sprint|33,33%|100%|
+|Percentual de métricas coletadas|57,89%|57,89%|
+|Percentual de melhoria de métricas|22,22%|22,22%|
+|Percentual de critérios de aceitação concluídos por feature|-|-|
+|Percentual de histórias entregues por sprints|0%|57,14%|
+|Percentual de código testado (Avaleasy APP)|-|NÃO CONFIGURADO|
+|Percentual de código testado (Avaleasy Backend)|-|NÃO CONFIGURADO|
+|Complexidade Ciclomática (Avaleasy APP)|2|2|
+|Complexidade Ciclomática (Avaleasy Backend)|0|0|
+|Número de erros referentes a folha de estilo proposta (Avaleasy APP)|-|NÃO CONFIGURADO|
+|Número de erros referentes a folha de estilo proposta (Avaleasy Backend)|-|NÃO CONFIGURADO|
+|Duplicação de código (Avaleasy APP)|2|2|
+|Duplicação de código (Avaleasy Backend)|6|6|
+|Percentual de endpoints documentados|-|NÃO CONFIGURADO|
+|Percentual de comentários no código (Avaleasy APP)|-|NÃO CONFIGURADO|
+|Percentual de comentários no código (Avaleasy Backend)|-|NÃO CONFIGURADO|
+|Burndown|-| 9 |
+|Velocity|6,4|6,83|
+
+**PMM = QMM / QTM * 100 => 4/18 * 100 = 22,22%**
 
 ---
 
@@ -83,38 +131,37 @@ Foram 4  histórias entregues de um total de 7 planejadas.
 ---
 
 * **Percentual de código testado**
+      Métrica não coletada por falta de integração com a ferramenta.
 
 ---
 
 * **Número de erros referentes a folha de estilo proposta**
-
+      Métrica não coletada por falta de integração com a ferramenta.
 ---
 
 * **Duplicação de código e Complexidade Ciclomática**  
 
-**Avaleasy Backend**
+![](imgs/ferramenta/sprint6_avaleasyback.jpg) 
 
-![](imgs/ferramenta/sprint6_avaleasybackend_complexidade_duplicacao.jpg) 
-
-   Complexidade Ciclomática: 0
-   Duplicação de Código: 6
+Complexidade Ciclomática: 0
+Duplicação de Código: 6
 
 
 **Avaleasy App**
 
-![](imgs/ferramenta/sprint6_avaleasyapp_complexidade_duplicacao.jpg)
+![](imgs/ferramenta/sprint6_avaleasyapp.jpg)
 
-   Complexidade Ciclomática: 2
-   Duplicação de Código: 2
+Complexidade Ciclomática: 2
+Duplicação de Código: 2
 
 ---
 
 * **Percentual de endpoints documentados**
-
+      Métrica não coletada por falta de integração com a ferramenta.
 ---
 
 * **Percentual de comentários no código**
-
+      Métrica não coletada por falta de integração com a ferramenta.
 ---
 
 * **Burndown**
@@ -141,5 +188,26 @@ f(t) = 9
 
 ## 3. Análise
 
+| Métrica | Resultado | Análise segundo indicador |
+|:--:|:--:|:--:|
+|Percentual de aderência ao processo| 100% | ÓTIMO |
+|Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
+|Percentual de métricas coletadas | 57,89% | REGULAR |
+|Percentual de melhoria de métricas| -- | -- |
+|Percentual de histórias entregues por sprints| 57,14% | REGULAR |
+|Percentual de código testado (Avaleasy APP)| -- | NÃO CONFIGURADO |
+|Percentual de código testado (Avaleasy Backend)| -- | NÃO CONFIGURADO |
+|Complexidade ciclomática (Avaleasy APP) | 2 | ÓTIMO |
+|Complexidade ciclomática (Avaleasy Backend) | 0 | ÓTIMO |
+|Número de erros referentes a folha de estilo proposta (APP) | -- | NÃO CONFIGURADO |
+|Número de erros referentes a folha de estilo proposta (API) | -- | NÃO CONFIGURADO|
+|Duplicação de código (Avaleasy APP) | 2 | REGULAR |
+|Duplicação de código (Avaleasy Backend) | 6 | REGULAR |
+|Percentual de endpoints documentados| -- | NÃO CONFIGURADO |
+|Percentual de comentários no código (Avaleasy APP) |--| NÃO CONFIGURADO |
+|Percentual de comentários no código (Avaleasy Backend) |--| NÃO CONFIGURADO |
+|Burndown|9|REGULAR*|
+|Velocity|6,83|RUIM*|
+  *Análise baseada na variação do gráfico.
 
 ---
