@@ -94,15 +94,15 @@ QMC / QMP * 100 => 10/12 * 100 = 83,3%.**
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|100%||
-|Percentual de artefatos planejados concluídos por sprint|100%||
-|Percentual de métricas coletadas|83,3%||
-|Percentual de melhoria de métricas|25%|%|
-|Percentual de histórias entregues por sprints| 25% | % |
-|Percentual de código testado (APP)|47,8| % |
-|Complexidade Ciclomática (APP)|0||
+|Percentual de aderência ao processo|100%|100%|
+|Percentual de artefatos planejados concluídos por sprint|100%|100%|
+|Percentual de métricas coletadas|83,3%|83,3%|
+|Percentual de melhoria de métricas|25%|14%|
+|Percentual de histórias entregues por sprints| 25% | 75% |
+|Percentual de código testado (APP)|47,8| 36,1% |
+|Complexidade Ciclomática (APP)|0|3|
 |Número de erros referentes a folha de estilo proposta|--|--|
-|Duplicação de código (APP)|17||
+|Duplicação de código (APP)|17|37|
 |Percentual de endpoints documentados|NÃO SE APLICA| --|
 
 ---
@@ -169,7 +169,7 @@ Métrica não coletada por falta de integração com a ferramenta.
 |Percentual de aderência ao processo| 100% | OTIMO |
 |Percentual de artefatos planejados concluídos por sprint| 100% | OTIMO |
 |Percentual de métricas coletadas | 83,3% | BOM |
-|Percentual de melhoria de métricas| FAZENDO% | RUIM |
+|Percentual de melhoria de métricas| 14% | RUIM |
 |Percentual de histórias entregues por sprints| 75% | BOM  |
 |Percentual de código testado (APP)| 36,1% | RUIM |
 |Complexidade ciclomática (APP) | 3 | REGULAR |
