@@ -23,7 +23,7 @@ Rafael Bragança
 |Percentual de melhoria de métricas| ✔ | -- |
 |Percentual de critérios de aceitação concluídos por feature| N | A métrica só é coletada ao fim de uma release, como é definido no Plano de Medição |
 |Percentual de histórias entregues por sprints|✔|  -- |
-|Percentual de código testado (APP)| X | FERRAMENTA NÃO CONFIGURADA |
+|Percentual de código testado (APP)| ✔ | Coleta retroativa |
 |Complexidade Ciclomática (APP) | ✔ | -- |
 |Número de erros referentes a folha de estilo proposta (APP)|X| FERRAMENTA NÃO CONFIGURADA |
 |Duplicação de código (APP)| ✔ | -- |
@@ -37,7 +37,6 @@ Rafael Bragança
 
 * **Percentual de aderência ao processo**
 
-* **Percentual de aderência ao processo**
 
 A **quantidade de atividades planejadas para a sprint** foi coletada do conjunto de atividades definidas no processo de desenvolvimento.
 A **quantidade de atividades realizadas** foi coletada a partir do repositório e dos documentos de planejamento e review.
@@ -51,13 +50,13 @@ A **quantidade de atividades realizadas** foi coletada a partir do repositório 
 |Validar Requisitos|✔|
 |Planejar Sprint|✔|
 |Desenvolver|✔|
-|Testar|x|
+|Testar|✔|
 |Realizar reunião com a equipe|✔|
 |Revisar|✔|
 |Realizar Retrospectiva|✔|
 
 
-**QPS = 10, QAR = 11; PAP = 10/11 * 100 => 90,9%**
+**QPS = 10, QAR = 11; PAP = 11/11 * 100 => 100%**
 
 ---
 
@@ -69,10 +68,10 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 |Artefato|Concluído?|
 |:--:|:--:|
 |Backlog da Sprint|✔|
-|Testes de Software|x|
+|Testes de Software|✔|
 |Incremento de Software|✔|
 
-**QAP = 3, QAC = 2. PAP = 2/3 * 100 = 66%**
+**QAP = 3, QAC = 3. PAP = 3/3 * 100 = 100%**
 
 ---
 
@@ -86,7 +85,7 @@ OBS:
 * Endpoints não se aplica, pois se trata do front end.
 * Percentual de critérios de aceitação, é coletado apenas ao final da realese. 
 
-QMC / QMP * 100 => 9/12 * 100 = 75%.**
+QMC / QMP * 100 => 9/12 * 100 = 83,3%.**
 
 ---
 
@@ -95,15 +94,15 @@ QMC / QMP * 100 => 9/12 * 100 = 75%.**
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|90.9%|--|
-|Percentual de artefatos planejados concluídos por sprint|66%|--|
-|Percentual de métricas coletadas|41,6%|25%|
-|Percentual de melhoria de métricas|75%|--|
-|Percentual de histórias entregues por sprints| 66%| -- |
+|Percentual de aderência ao processo|90.9%|100%|
+|Percentual de artefatos planejados concluídos por sprint|66%|100%|
+|Percentual de métricas coletadas|63,3%||
+|Percentual de melhoria de métricas|25%|--|
+|Percentual de histórias entregues por sprints| 80%| -- |
 |Percentual de código testado (APP)|--|--|
 |Complexidade Ciclomática (APP)|0|0|
 |Número de erros referentes a folha de estilo proposta|--|--|
-|Duplicação de código (APP)|6|17|
+|Duplicação de código (APP)|6||
 |Percentual de endpoints documentados|NÃO SE APLICA||
 
 ---
@@ -118,7 +117,9 @@ Numero de histórias entregues / Número de histórias planejadas * 100 = 25%
 
 * **Percentual de código testado**
 
-Projeto ainda não realiza testes.
+![](imgs/ferramenta/mps_grimorio_sprint4_cobertura.png)
+
+Perecentual total é: 47.83%
 
 ---
 
@@ -131,6 +132,7 @@ Métrica não coletada por falta de integração com a ferramenta.
 * **Duplicação de código e Complexidade Ciclomática**
 
 
+![](imgs/ferramenta/sprint4_grimorio.jpg)
 
 ---
 
@@ -164,18 +166,17 @@ Métrica não coletada por falta de integração com a ferramenta.
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| -- | -- |
-|Percentual de artefatos planejados concluídos por sprint| -- | -- |
-|Percentual de métricas coletadas | -- | -- |
-|Percentual de melhoria de métricas| 0% | RUIM |
-|Percentual de histórias entregues por sprints| -- | --  |
-|Percentual de código testado (APP)|  | NÃO CONFIGURADO |
+|Percentual de aderência ao processo| 100% | -- |
+|Percentual de artefatos planejados concluídos por sprint| 100% | -- |
+|Percentual de métricas coletadas | 83,3% | -- |
+|Percentual de melhoria de métricas| fazer | RUIM |
+|Percentual de histórias entregues por sprints| 25% | --  |
+|Percentual de código testado (APP)| 47,8% |  |
 |Complexidade ciclomática (APP) | 0 | ÓTIMO |
-|Número de erros referentes a folha de estilo proposta (APP) |  | NÃO CONFIGURADO |
+|Número de erros referentes a folha de estilo proposta (APP) | -- | NÃO CONFIGURADO |
 |Duplicação de código (APP) | 17 | REGULAR |
-|Percentual de endpoints documentados|  | NÃO SE APLICA |
+|Percentual de endpoints documentados| -- | NÃO SE APLICA |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
-|Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
  
 ---
