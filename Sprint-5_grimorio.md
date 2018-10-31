@@ -169,12 +169,12 @@ Métrica não coletada por falta de integração com a ferramenta.
 |Percentual de aderência ao processo| 100% | OTIMO |
 |Percentual de artefatos planejados concluídos por sprint| 100% | OTIMO |
 |Percentual de métricas coletadas | 83,3% | BOM |
-|Percentual de melhoria de métricas| 25% | RUIM |
-|Percentual de histórias entregues por sprints| 25% | RUIM  |
-|Percentual de código testado (APP)| 47,8% | RUIM |
-|Complexidade ciclomática (APP) | 0 | ÓTIMO |
+|Percentual de melhoria de métricas| FAZENDO% | RUIM |
+|Percentual de histórias entregues por sprints| 75% | BOM  |
+|Percentual de código testado (APP)| 36,1% | RUIM |
+|Complexidade ciclomática (APP) | 3 | REGULAR |
 |Número de erros referentes a folha de estilo proposta (APP) | -- | NÃO CONFIGURADO |
-|Duplicação de código (APP) | 17 | REGULAR |
+|Duplicação de código (APP) | 37 | REGULAR |
 |Percentual de endpoints documentados| -- | NÃO SE APLICA |
 |Percentual de comentários no código (APP) | -- | NÃO CONFIGURADO |
 
