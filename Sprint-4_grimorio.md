@@ -85,7 +85,7 @@ OBS:
 * Endpoints não se aplica, pois se trata do front end.
 * Percentual de critérios de aceitação, é coletado apenas ao final da realese. 
 
-QMC / QMP * 100 => 9/12 * 100 = 83,3%.**
+QMC / QMP * 100 => 10/12 * 100 = 83,3%.**
 
 ---
 
@@ -96,14 +96,14 @@ QMC / QMP * 100 => 9/12 * 100 = 83,3%.**
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo|90.9%|100%|
 |Percentual de artefatos planejados concluídos por sprint|66%|100%|
-|Percentual de métricas coletadas|63,3%||
-|Percentual de melhoria de métricas|25%|--|
-|Percentual de histórias entregues por sprints| 80%| -- |
-|Percentual de código testado (APP)|--|--|
+|Percentual de métricas coletadas|63,3%|83,3%|
+|Percentual de melhoria de métricas|25%|25%|
+|Percentual de histórias entregues por sprints| 80% | 25% |
+|Percentual de código testado (APP)|--| 47,8% |
 |Complexidade Ciclomática (APP)|0|0|
 |Número de erros referentes a folha de estilo proposta|--|--|
-|Duplicação de código (APP)|6||
-|Percentual de endpoints documentados|NÃO SE APLICA||
+|Duplicação de código (APP)|6|17|
+|Percentual de endpoints documentados|NÃO SE APLICA| --|
 
 ---
 
@@ -117,7 +117,7 @@ Numero de histórias entregues / Número de histórias planejadas * 100 = 25%
 
 * **Percentual de código testado**
 
-![](imgs/ferramenta/mps_grimorio_sprint4_cobertura.png)
+![](imgs/ferramenta/mps_grimorio_sprint4_cobertura.jpg)
 
 Perecentual total é: 47.83%
 
@@ -166,17 +166,17 @@ Métrica não coletada por falta de integração com a ferramenta.
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| 100% | -- |
-|Percentual de artefatos planejados concluídos por sprint| 100% | -- |
-|Percentual de métricas coletadas | 83,3% | -- |
-|Percentual de melhoria de métricas| fazer | RUIM |
-|Percentual de histórias entregues por sprints| 25% | --  |
-|Percentual de código testado (APP)| 47,8% |  |
+|Percentual de aderência ao processo| 100% | OTIMO |
+|Percentual de artefatos planejados concluídos por sprint| 100% | OTIMO |
+|Percentual de métricas coletadas | 83,3% | BOM |
+|Percentual de melhoria de métricas| 25% | RUIM |
+|Percentual de histórias entregues por sprints| 25% | RUIM  |
+|Percentual de código testado (APP)| 47,8% | RUIM |
 |Complexidade ciclomática (APP) | 0 | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (APP) | -- | NÃO CONFIGURADO |
 |Duplicação de código (APP) | 17 | REGULAR |
 |Percentual de endpoints documentados| -- | NÃO SE APLICA |
-|Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
+|Percentual de comentários no código (APP) | -- | NÃO CONFIGURADO |
 
  
 ---
