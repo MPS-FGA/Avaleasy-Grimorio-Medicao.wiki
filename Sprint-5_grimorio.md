@@ -11,7 +11,6 @@ Ateldy Brasil
 
 Pedro Sales
 
-Rafael Bragança
 
 ### 1.2. Índice de Métricas
 
@@ -174,7 +173,7 @@ Métrica não coletada por falta de integração com a ferramenta.
 |Percentual de código testado (APP)| 36,1% | RUIM |
 |Complexidade ciclomática (APP) | 3 | REGULAR |
 |Número de erros referentes a folha de estilo proposta (APP) | -- | NÃO CONFIGURADO |
-|Duplicação de código (APP) | 37 | REGULAR |
+|Duplicação de código (APP) | 36 | REGULAR |
 |Percentual de endpoints documentados| -- | NÃO SE APLICA |
 |Percentual de comentários no código (APP) | -- | NÃO CONFIGURADO |
 
