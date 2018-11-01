@@ -96,12 +96,12 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|-|81,81%|
-|Percentual de artefatos planejados concluídos por sprint|-|33,33%|
-|Percentual de métricas coletadas|15,78%|57,89%|
-|Percentual de melhoria de métricas|0%|22,22%|
+|Percentual de aderência ao processo|100%|81,81%|
+|Percentual de artefatos planejados concluídos por sprint|100%|33,33%|
+|Percentual de métricas coletadas|57,89%|57,89%|
+|Percentual de melhoria de métricas|7,69%|0%|
 |Percentual de critérios de aceitação concluídos por feature|-|-|
-|Percentual de histórias entregues por sprints|-|0%|
+|Percentual de histórias entregues por sprints|57,14%|0%|
 |Percentual de código testado (Avaleasy APP)|-|NÃO CONFIGURADO|
 |Percentual de código testado (Avaleasy Backend)|-|NÃO CONFIGURADO|
 |Complexidade Ciclomática (Avaleasy APP)|2|2|
@@ -114,9 +114,9 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Percentual de comentários no código (Avaleasy APP)|-|NÃO CONFIGURADO|
 |Percentual de comentários no código (Avaleasy Backend)|-|NÃO CONFIGURADO|
 |Burndown|-| -- |
-|Velocity|-|6,4|
+|Velocity|8|6,4|
 
-**PMM = QMM / QTM * 100 => 4/18 * 100 = 22,22%**
+**PMM = QMM / QTM * 100 => 0/18 * 100 = 0%**
 
 
 ---
@@ -189,7 +189,7 @@ Ferramenta não configurada corretamente.
 |Percentual de aderência ao processo| 81,81% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 33,33% | RUIM |
 |Percentual de métricas coletadas | 57,89% | REGULAR |
-|Percentual de melhoria de métricas| -- | -- |
+|Percentual de melhoria de métricas| 0% | RUIM |
 |Percentual de histórias entregues por sprints| 0% | RUIM |
 |Percentual de código testado (Avaleasy APP)| -- | NÃO CONFIGURADO |
 |Percentual de código testado (Avaleasy Backend)| -- | NÃO CONFIGURADO |
@@ -204,6 +204,8 @@ Ferramenta não configurada corretamente.
 |Percentual de comentários no código (Avaleasy Backend) |--| NÃO CONFIGURADO |
 |Burndown|--|NÃO CONFIGURADO|
 |Velocity|6,4|RUIM*|
-  *Análise baseada na variação do gráfico.
+
+
+*Análise baseada na variação do gráfico.
 
 ---
