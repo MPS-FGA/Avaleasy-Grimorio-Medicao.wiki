@@ -177,5 +177,11 @@ Métrica não coletada por falta de integração com a ferramenta.
 |Percentual de endpoints documentados| NÃO SE APLICA | NÃO SE APLICA |
 |Percentual de comentários no código (APP) | -- | NÃO CONFIGURADO |
 
- 
+ Em termos de desempenho, até o momento essa foi a pior sprint. Não houve incremento de software, problemas com a tecnologia são constantes devido a falta de experiência da equipe, e houveram bastante falhas de comunicação, e também não houve grande comprometimento dos alunos, segundo o próprio scrum master, foram levantado pontos a melhor: 
+
+- Aumentar o nível de comprometimento com o projeto. 
+- Melhorar comunicação.
+
+As métricas que não são relacionadas a entregas se mantiveram a sprint anterior.
+
 ---

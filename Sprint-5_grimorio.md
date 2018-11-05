@@ -177,5 +177,8 @@ Métrica não coletada por falta de integração com a ferramenta.
 |Percentual de endpoints documentados| -- | NÃO SE APLICA |
 |Percentual de comentários no código (APP) | -- | NÃO CONFIGURADO |
 
- 
+ Como levantado na sprint anterior os desenvolvedores tiveram bastante dificuldades com a tecnologia e não houve um grande incremento de software, porem foi feito o compromisso de maior dedicação para sanar essas dificuldades encontradas e pode ser perbecebido durante essa sprint, o percentual de história entregues aumentou bastante de 25% foi para 75%, ainda não está em um nível ideal porem dado a problemas com a tecnologia é um aumento consideravel.
+ Em reflexo ao incremento de software as métricas relacionados ao código tiveram uma queda, é válido destacar a complexidade ciclomática que teve um um grande aumento.
+
+
 ---

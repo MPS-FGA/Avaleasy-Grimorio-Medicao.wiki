@@ -178,5 +178,9 @@ Métrica não coletada por falta de integração com a ferramenta.
 |Percentual de endpoints documentados| -- | NÃO SE APLICA |
 |Percentual de comentários no código (APP) | -- | NÃO CONFIGURADO |
 
+O total de métricas coletadas teve um aumento significativo a equipe de medição configurou a ferramenta e pode coletar mais métricas, a equipe de desenvolvimento pode testar a aplicação. 
+Essa sprint ocorreu uma queda em relação as histórias entregues, devido principalmente com dificuldades ligadas a tecnologia de desenvolvimento e o tempo que foi possível trabalhar no projeto.
+
+
  
 ---
