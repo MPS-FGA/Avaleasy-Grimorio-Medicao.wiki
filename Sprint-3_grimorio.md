@@ -180,7 +180,8 @@ Ferramenta não configurada corretamente.
 |Percentual de endpoints documentados|  | NÃO SE APLICA |
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
 
-
+Em sala foi conversado com a professora a questão das métricas que necessitavam ser coletadas, a atribuição dessa tarefa ficou para a equipe de medição mesmo, devido a complexidade de desenvolvimento acrescentar mais uma tarefa poderia comprometer as entregas.
+Houve um bom rendimento nessa sprint no que diz respeito a relação de histórias entregues, foi o melhor até agora, a equipe terminou bastante débito de sprints passadas e ao final dessa sprint ainda foi entregue um item bastante importante no que diz respeito a coleta de métricas, a ferramenta de integração contínua pode ser integrada, essa que se faz bastante necessária para a coleta de métricas.
 
 ---
 

@@ -183,9 +183,10 @@ Ferramenta não configurada corretamente.
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
 |Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
-\* = Não existe folha de etilo configurada na integração contínua da API.
-
-\*** = Não há indicador para essa porcentagem. 
+Podemos perceber uma melhoria em relação ao desenvolvimento, a equipe pode entregar mais histórias, porém ainda não está um em um bom nível de entregas. Muitos problemas com configuração de ambiente de desenvolvimento acarretaram em dificuldades de desenvolvimento.
+Como ponto positivo, a equipe pode se adequar melhor ao processo de desenvolvimento produzindo mais artefatos.
+Foi ao final dessa sprint que a equipe de medição se questionou em relação as métricas que deviam ser coletadas, é difícil coletar métricas quando a própria equipe ainda não configurou o ambiente e por isso não foi um fator de preocupação. Existem uma grande quantidade de métricas que a gente esperava receber, porém, existia uma inconsistência a essa tarefa, em diferentes documentos essa tarefa estava atribuída a diferentes grupos.
+Esse questionamento então foi levado a professora.
 
 ---
 

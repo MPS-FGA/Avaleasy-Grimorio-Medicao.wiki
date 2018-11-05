@@ -177,5 +177,7 @@ Ferramenta não configurada corretamente.
 |Percentual de endpoints documentados| -- | NÃO SE APLICA |
 |Percentual de comentários no código (APP) | -- | NÃO CONFIGURADO |
 
+Primeira sprint podemos perceber que ocorreram poucas entregues das histórias planejadas, em conversa com membros foi relatado dificuldade com as tecnologias escolhidas, o pessoal tinha pouca ou nenhuma experiência com o react native que é uma linguagem complexa e exige um certo grau de experiência com o javascript, além disso é complexto configurar o ambiente de desenvolvimento existem várias dependências. 
+
 ---
 
