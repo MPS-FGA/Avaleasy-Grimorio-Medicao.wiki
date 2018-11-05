@@ -208,6 +208,7 @@ f(t) = 9
 |Percentual de comentários no código (Avaleasy Backend) |--| NÃO CONFIGURADO |
 |Burndown|9|REGULAR*|
 |Velocity|6,83|RUIM*|
-  *Análise baseada na variação do gráfico.
+
+*Análise baseada na variação do gráfico.
 
 ---
