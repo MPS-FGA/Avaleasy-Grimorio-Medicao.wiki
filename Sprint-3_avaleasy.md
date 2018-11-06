@@ -205,4 +205,6 @@ Junto com o backend, imagem anterior.
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
 |Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
+A entrega de histórias do usuário caiu para 33%. A equipe relatou problemas com a tecnologia, problemas com o ambiente de desenvolvimento e falta de tempo para pareamento devido à Semana Universitária. Ainda assim, as poucas histórias de usuário entregues, apresentavam incremento e testes, mantendo o Percentual de aderência ao processo e o Percentual de artefatos planejados concluídos por sprint com 100%.
+
 ---

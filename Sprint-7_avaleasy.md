@@ -211,4 +211,6 @@ f(t) = 16
 
 *Análise baseada na variação do gráfico.
 
+Na sprint 7 houve mais uma grande queda no desempenho. Existe um planejamento documentado, porém nenhuma sinalização de de desenvolvimento, testes, e documento de Revisão de sprint. Devido a tais problemas, o Percentual de aderência ao processo e o Percentual de artefatos planejados concluídos por sprint caem para 63,63% e 33,33% respectivamente. Pela falta de documentação e de relatos dos membros, o percentual de histórias entregues chega a 0%, mas sem justificativas. Portanto, a complexidade ciclomática e a duplicação de código permanecem a mesma, o Velocity cai para 5,85 e o gráfico de burndown demonstra que nenhum ponto foi "queimado". 
+
 ---

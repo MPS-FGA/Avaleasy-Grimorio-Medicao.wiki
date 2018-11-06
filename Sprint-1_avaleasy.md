@@ -207,5 +207,7 @@ Junto com o backend, imagem anterior.
 |Percentual de comentários no código (APP)** | | NÃO CONFIGURADO |
 |Percentual de comentários no código (API)** | | NÃO CONFIGURADO |
 
+Na sprint 1, através dos relatos, é notório que houveram dificuldades na entrega de histórias de usuário devido a falta de conhecimento no framework e pela dependência entre as histórias, gerando um percentual de histórias entregues por sprints de 28,57%, que não envolviam incremento de software. Isso afetou o Percentual de artefatos planejados concluídos por sprint, que por não haver nem testes nem incremento, se consolidou em 33%.
+
 ---
 

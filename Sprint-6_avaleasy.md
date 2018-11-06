@@ -211,4 +211,6 @@ f(t) = 9
 
 *Análise baseada na variação do gráfico.
 
+A sprint obteve uma melhora significativa em relação a anterior. Foram entregues 57,14% das histórias planejadas. Relatos da equipe denunciaram falta de comprometimento de membros, falta de conhecimento da tecnologia e de testes. O Percentual de aderência ao processo e o Percentual de artefatos planejados concluídos por sprint conseguiram atingir sua totalidade, devido ao incremento de software e testes feitos. O gráfico de Burndown indica a "queima de pontos" apenas no final da sprint e o Velocity (6,83) mostra mais pontos entregues em relação à sprint anterior, porém o gráfico apresenta uma oscilação muito grande entre as últimas sprints. A complexidade ciclomática e a duplicação de código permanecem a mesma, mostrando que não houve avanço.
+
 ---

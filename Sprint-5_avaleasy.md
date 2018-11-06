@@ -208,4 +208,6 @@ Ferramenta não configurada corretamente.
 
 *Análise baseada na variação do gráfico.
 
+Essa sprint apresentou um desempenho ruim em relação às outras. Houve planejamento, mas nenhuma história de usuário foi entregue, devido à falta de comprometimento de membros. Além disso, foi relatado uma falta de organização no código, que resultou em uma revisão mal feita que prejudicou o desenvolvimento do frontend. Portanto, o Percentual de aderência ao processo e o Percentual de artefatos planejados concluídos por sprint apresentaram queda (81,81% e 33,33% respectivamente). A complexidade ciclomática e a duplicação de código permanecem a mesma, mostrando uma não preocupação no momento. O velocity também é prejudicado devido à falta de histórias entregues, consolidando em 6,4.
+
 ---

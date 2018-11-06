@@ -196,4 +196,6 @@ Ferramenta não configurada corretamente.
 
 *Análise baseada na variação do gráfico.
 
+A equipe conseguiu um aumento na entrega de histórias de usuário em relação à sprint anterior (57,14%), com a conclusão de histórias complexas. As histórias não entregues são consequencias da dificuldade com a tecnologia usada para construir o app (React Native), dificuldades com testes e dependências entre histórias. Além disso, métricas relativas à complexidade ciclomática, duplicação de código e velocity foram adicionadas e o Percentual de métricas coletadas chegou a 57,89%. Obteve-se uma boa complexidade (0 e 2 pontos) e alguns problemas com duplicação de código (2 e 6 pontos). O gráfico do Velocity (8) apresentou grande variação, demonstrando uma não constância na conclusão de histórias de usuário.
+
 ---

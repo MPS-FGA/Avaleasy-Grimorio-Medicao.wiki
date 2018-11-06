@@ -204,5 +204,7 @@ Junto com o backend, imagem anterior.
 |Percentual de comentários no código (APP) |  | NÃO CONFIGURADO |
 |Percentual de comentários no código (API) | | NÃO CONFIGURADO |
 
+Na sprint 2 a equipe obteve uma melhora significativa na entrega de histórias de usuário (chegando à 78,5%), devido a melhora no planejamento delas, que foram divididas em US de Frontend e US de Backend, além de definirem uma baseline para o velocity. Portanto, com a equiparação da equipe em relação à tecnologia, obteve-se incremento e testes de software, elevando o Percentual de aderência ao processo e o Percentual de artefatos planejados concluídos por sprint à 100%.
+
 ---
 
