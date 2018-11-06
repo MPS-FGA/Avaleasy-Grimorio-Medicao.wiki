@@ -97,7 +97,7 @@ QMC / QMP * 100 => 10/12 * 100 = 83,3%.**
 |Percentual de artefatos planejados concluídos por sprint|100%|33,3%|
 |Percentual de métricas coletadas|83,3%|83,3%|
 |Percentual de melhoria de métricas|25%|14%|
-|Percentual de histórias entregues por sprints| 25% | 75% |
+|Percentual de histórias entregues por sprints| 75% | 0% |
 |Percentual de código testado (APP)|47,8| 36,1% |
 |Complexidade Ciclomática (APP)|0|3|
 |Número de erros referentes a folha de estilo proposta|--|--|
